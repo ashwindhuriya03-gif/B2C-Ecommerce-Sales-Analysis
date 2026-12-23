@@ -90,24 +90,24 @@ The dashboard includes the following visualizations and KPIs:
 The repository is organized as follows:
 
 ```
-B2C Ecommerce Sales Dashboard.pbix
-│
-├── Background/
-│   └── Dark Gradient
+Background Image/
+│   └── Dark Gradient.png
 │
 ├── Datasets/
 │   ├── Details.csv
 │   └── Orders.csv
 │
 ├── Screenshots/
-│   ├── screenshort1.PNG
-│   ├── screenshort2.PNG
-│   ├── screenshort3.PNG
-│   ├── screenshort4.PNG
-│   ├── screenshort5.PNG
-│   ├── screenshort6.PNG
-│   ├── screenshort7.PNG
-│   └── screenshort8.PNG
+│   ├── screenshot1.PNG
+│   ├── screenshot2.PNG
+│   ├── screenshot3.PNG
+│   ├── screenshot4.PNG
+│   ├── screenshot5.PNG
+│   ├── screenshot6.PNG
+│   ├── screenshot7.PNG
+│   └── screenshot8.PNG
+│
+├── B2C Ecommerce Sales Dashboard.pbix
 │
 └── README.md
 ```
