@@ -1,0 +1,1580 @@
+Order ID,Amount,Profit,Quantity,Category,Sub-Category,PaymentMode,AVG 
+B-27001,52949,11222,2,Electronics,Cameras,Net Banking,26475
+B-27001,72688,-4856,6,Furniture,Storage Cabinets,Net Banking,12115
+B-27001,42092,761,5,Furniture,Office Chairs,Credit Card,8418
+B-27002,57597,6743,8,Electronics,Cameras,EMI,7200
+B-27002,145991,-5772,6,Furniture,Office Chairs,Net Banking,24332
+B-27003,66217,9488,8,Furniture,Storage Cabinets,Debit Card,8277
+B-27003,52417,7650,1,Electronics,Gaming Consoles,Cash on Delivery,52417
+B-27004,84380,15340,5,Furniture,Bookshelves,Debit Card,16876
+B-27004,342961,-6189,6,Electronics,Cameras,EMI,57160
+B-27004,395376,-9476,6,Electronics,Gaming Consoles,Credit Card,65896
+B-27004,22095,428,7,Clothing,Jeans,Cash on Delivery,3156
+B-27005,46193,2476,3,Furniture,Office Chairs,Debit Card,15398
+B-27005,155570,28468,6,Furniture,Storage Cabinets,UPI,25928
+B-27005,98299,22735,6,Electronics,Headphones,Cash on Delivery,16383
+B-27006,18910,-1077,2,Furniture,Bookshelves,Net Banking,9455
+B-27006,19354,-1432,5,Clothing,Jeans,EMI,3871
+B-27006,32302,6066,8,Clothing,Jackets,EMI,4038
+B-27007,74096,19186,1,Electronics,Headphones,UPI,74096
+B-27007,103368,1799,6,Furniture,Storage Cabinets,Credit Card,17228
+B-27007,16175,4218,6,Clothing,Jeans,Credit Card,2696
+B-27008,72603,3384,6,Furniture,Sofas,Net Banking,12101
+B-27008,173801,44028,4,Electronics,Gaming Consoles,EMI,43450
+B-27008,33028,-2484,7,Clothing,Dresses,Net Banking,4718
+B-27008,176845,45416,6,Furniture,Bookshelves,Net Banking,29474
+B-27008,13522,-537,5,Clothing,Jackets,Debit Card,2704
+B-27009,2756,549,7,Clothing,Jackets,Net Banking,394
+B-27009,24428,3217,1,Furniture,Office Chairs,EMI,24428
+B-27009,204745,19550,8,Electronics,Smartphones,Debit Card,25593
+B-27009,229617,5359,4,Electronics,Smartphones,Debit Card,57404
+B-27010,225008,24611,8,Electronics,Cameras,Cash on Delivery,28126
+B-27010,121010,6723,4,Electronics,Smartphones,Credit Card,30253
+B-27011,15620,2531,6,Clothing,Jackets,Net Banking,2603
+B-27011,1888,263,4,Clothing,Kurtas,Debit Card,472
+B-27011,134674,-4649,8,Electronics,Cameras,UPI,16834
+B-27011,2712,544,4,Clothing,Kurtas,Credit Card,678
+B-27012,96127,-2690,4,Furniture,Bookshelves,EMI,24032
+B-27012,82453,1225,5,Furniture,Office Chairs,UPI,16491
+B-27012,119643,25590,5,Furniture,Desk Lamps,Debit Card,23929
+B-27013,92485,-5632,5,Furniture,Bookshelves,Credit Card,18497
+B-27013,18924,3527,5,Clothing,Kurtas,EMI,3785
+B-27014,9859,2212,6,Clothing,Jackets,Cash on Delivery,1643
+B-27014,4275,339,5,Electronics,Cameras,Credit Card,855
+B-27015,96480,13768,6,Electronics,Cameras,Net Banking,16080
+B-27015,23691,-1225,1,Furniture,Sofas,EMI,23691
+B-27015,10470,960,3,Clothing,Jackets,Debit Card,3490
+B-27015,16055,-496,6,Clothing,Footwear,Debit Card,2676
+B-27016,46032,7980,7,Furniture,Office Chairs,EMI,6576
+B-27016,1473,181,3,Clothing,T-shirts,UPI,491
+B-27016,87265,11894,3,Furniture,Study Tables,UPI,29088
+B-27016,135730,6129,6,Electronics,Gaming Consoles,Debit Card,22622
+B-27017,2103,464,2,Furniture,Storage Cabinets,UPI,1052
+B-27017,14335,-385,5,Clothing,T-shirts,EMI,2867
+B-27017,5712,338,5,Clothing,T-shirts,Cash on Delivery,1142
+B-27017,138544,4034,2,Electronics,Smart Watches,Net Banking,69272
+B-27018,128876,21899,5,Electronics,Headphones,UPI,25775
+B-27018,7221,85,3,Electronics,Cameras,UPI,2407
+B-27018,45945,6619,4,Furniture,Storage Cabinets,EMI,11486
+B-27019,2197,204,3,Furniture,Office Chairs,Net Banking,732
+B-27019,113777,30292,4,Furniture,Sofas,UPI,28444
+B-27019,72421,431,3,Electronics,Cameras,EMI,24140
+B-27020,11786,2694,7,Clothing,Jackets,Debit Card,1684
+B-27020,36706,4892,3,Furniture,Storage Cabinets,EMI,12235
+B-27020,75429,9051,5,Furniture,Sofas,Debit Card,15086
+B-27021,22999,2790,8,Electronics,Smartphones,Debit Card,2875
+B-27021,73570,3944,8,Electronics,Smart Watches,UPI,9196
+B-27021,8774,1998,1,Furniture,Study Tables,Credit Card,8774
+B-27022,134293,7664,6,Furniture,Storage Cabinets,Net Banking,22382
+B-27022,57225,8308,1,Electronics,Headphones,Credit Card,57225
+B-27023,5721,-294,1,Electronics,Smart Watches,Credit Card,5721
+B-27023,27084,3741,4,Furniture,Sofas,Credit Card,6771
+B-27023,22738,1405,6,Clothing,Jackets,EMI,3790
+B-27023,477641,21135,8,Electronics,Smartphones,Credit Card,59705
+B-27023,13356,2693,5,Furniture,Study Tables,Credit Card,2671
+B-27024,7686,1071,1,Furniture,Bookshelves,EMI,7686
+B-27024,125491,10658,5,Electronics,Laptops,Debit Card,25098
+B-27024,76527,13558,6,Electronics,Gaming Consoles,UPI,12755
+B-27025,3595,850,1,Clothing,T-shirts,EMI,3595
+B-27025,25280,1459,1,Furniture,Office Chairs,Debit Card,25280
+B-27025,24281,-1907,2,Furniture,Storage Cabinets,Cash on Delivery,12141
+B-27026,136992,27371,5,Furniture,Office Chairs,Debit Card,27398
+B-27026,13195,2417,6,Clothing,Jeans,Cash on Delivery,2199
+B-27026,71796,-5312,4,Furniture,Bookshelves,Credit Card,17949
+B-27027,18948,658,6,Clothing,Kurtas,UPI,3158
+B-27027,32040,2574,6,Clothing,Jackets,Debit Card,5340
+B-27027,50881,5583,4,Furniture,Bookshelves,Net Banking,12720
+B-27028,9600,-240,4,Clothing,Dresses,EMI,2400
+B-27028,42250,-3030,1,Electronics,Cameras,Credit Card,42250
+B-27029,50601,12779,3,Furniture,Storage Cabinets,Net Banking,16867
+B-27029,50224,4736,4,Electronics,Gaming Consoles,Credit Card,12556
+B-27030,21671,-1640,8,Furniture,Bookshelves,Credit Card,2709
+B-27030,2297,-127,1,Clothing,Dresses,Net Banking,2297
+B-27031,3489,699,1,Clothing,T-shirts,Net Banking,3489
+B-27031,21761,2673,6,Clothing,Footwear,UPI,3627
+B-27031,294305,40862,5,Electronics,Headphones,UPI,58861
+B-27032,3900,889,2,Clothing,Jackets,Cash on Delivery,1950
+B-27032,19591,-559,4,Clothing,Dresses,UPI,4898
+B-27032,122215,-7160,7,Furniture,Bookshelves,UPI,17459
+B-27033,458461,-4290,7,Electronics,Headphones,Net Banking,65494
+B-27033,81188,12413,3,Furniture,Office Chairs,UPI,27063
+B-27034,25286,522,8,Clothing,Jackets,Net Banking,3161
+B-27034,232729,10009,7,Electronics,Cameras,EMI,33247
+B-27034,13767,84,3,Clothing,Footwear,EMI,4589
+B-27034,24888,-1496,1,Furniture,Bookshelves,Cash on Delivery,24888
+B-27035,25307,6390,6,Clothing,Kurtas,Credit Card,4218
+B-27035,35967,2932,4,Furniture,Study Tables,Cash on Delivery,8992
+B-27036,8273,-505,1,Furniture,Storage Cabinets,Cash on Delivery,8273
+B-27036,76235,-54,6,Furniture,Office Chairs,Cash on Delivery,12706
+B-27036,66143,6339,7,Furniture,Sofas,UPI,9449
+B-27037,65134,-4570,6,Furniture,Storage Cabinets,Cash on Delivery,10856
+B-27037,103230,-4530,8,Furniture,Desk Lamps,Cash on Delivery,12904
+B-27037,851,114,1,Clothing,Footwear,Cash on Delivery,851
+B-27038,139571,-8265,8,Furniture,Sofas,Credit Card,17446
+B-27038,26471,575,1,Electronics,Laptops,EMI,26471
+B-27038,26798,-2009,1,Electronics,Laptops,Cash on Delivery,26798
+B-27039,44184,6712,3,Furniture,Office Chairs,UPI,14728
+B-27039,14629,-461,3,Furniture,Study Tables,Cash on Delivery,4876
+B-27039,6336,-211,2,Electronics,Laptops,Cash on Delivery,3168
+B-27040,9141,-80,2,Clothing,Jackets,UPI,4571
+B-27040,14486,72,4,Clothing,Footwear,Cash on Delivery,3622
+B-27040,142644,24230,3,Electronics,Headphones,UPI,47548
+B-27040,232315,-6891,8,Furniture,Storage Cabinets,EMI,29039
+B-27041,598209,23145,8,Electronics,Smartphones,Cash on Delivery,74776
+B-27041,153184,34144,4,Electronics,Headphones,Debit Card,38296
+B-27041,99814,17499,8,Electronics,Laptops,UPI,12477
+B-27042,4730,374,1,Electronics,Cameras,Net Banking,4730
+B-27042,372878,-20912,7,Electronics,Smart Watches,EMI,53268
+B-27042,42474,9813,1,Electronics,Smart Watches,Debit Card,42474
+B-27043,10936,1252,4,Clothing,Jackets,Debit Card,2734
+B-27043,11934,3175,1,Furniture,Sofas,Credit Card,11934
+B-27043,15642,2928,5,Electronics,Smart Watches,Cash on Delivery,3128
+B-27044,53012,13712,6,Furniture,Sofas,Credit Card,8835
+B-27044,316707,46386,5,Electronics,Gaming Consoles,EMI,63341
+B-27045,53171,14071,3,Furniture,Storage Cabinets,Cash on Delivery,17724
+B-27045,38269,7622,1,Electronics,Gaming Consoles,UPI,38269
+B-27045,20374,2054,7,Clothing,Footwear,Debit Card,2911
+B-27046,73786,4015,6,Electronics,Cameras,Debit Card,12298
+B-27046,280926,14132,6,Electronics,Headphones,Cash on Delivery,46821
+B-27046,15568,3890,5,Electronics,Laptops,EMI,3114
+B-27047,10083,2212,8,Clothing,Dresses,Cash on Delivery,1260
+B-27047,107340,20551,2,Electronics,Smartphones,EMI,53670
+B-27048,135165,6130,6,Furniture,Desk Lamps,Credit Card,22528
+B-27048,207088,27373,8,Furniture,Study Tables,Debit Card,25886
+B-27048,259869,53992,8,Electronics,Headphones,Credit Card,32484
+B-27049,15247,1469,4,Furniture,Study Tables,EMI,3812
+B-27049,60971,2532,1,Electronics,Laptops,Debit Card,60971
+B-27050,142891,37708,6,Electronics,Gaming Consoles,Net Banking,23815
+B-27050,303260,5799,5,Electronics,Smartphones,UPI,60652
+B-27050,348208,4508,8,Electronics,Smart Watches,Credit Card,43526
+B-27051,119565,30789,5,Electronics,Gaming Consoles,Net Banking,23913
+B-27051,10423,-412,3,Furniture,Storage Cabinets,Credit Card,3474
+B-27051,66688,-1713,5,Electronics,Gaming Consoles,Cash on Delivery,13338
+B-27052,438847,43809,8,Electronics,Laptops,Credit Card,54856
+B-27052,340782,334,6,Electronics,Laptops,Net Banking,56797
+B-27052,225624,-12568,4,Electronics,Headphones,EMI,56406
+B-27052,25222,-1877,5,Clothing,Footwear,Debit Card,5044
+B-27053,55666,1581,4,Furniture,Sofas,Credit Card,13917
+B-27053,16218,905,3,Clothing,Jackets,UPI,5406
+B-27053,47855,-3364,5,Furniture,Bookshelves,UPI,9571
+B-27053,42013,1780,3,Furniture,Bookshelves,UPI,14004
+B-27054,12446,1364,4,Electronics,Headphones,EMI,3112
+B-27054,25447,1839,6,Clothing,Jackets,Debit Card,4241
+B-27054,18396,966,1,Furniture,Study Tables,Credit Card,18396
+B-27054,29244,-756,2,Furniture,Study Tables,UPI,14622
+B-27055,519243,-13499,8,Electronics,Smart Watches,Debit Card,64905
+B-27055,83978,3424,2,Electronics,Headphones,Net Banking,41989
+B-27055,142788,36852,4,Electronics,Cameras,Cash on Delivery,35697
+B-27055,38358,-260,1,Electronics,Smartphones,Net Banking,38358
+B-27055,12887,-238,1,Furniture,Bookshelves,EMI,12887
+B-27056,383290,2878,8,Electronics,Smart Watches,Debit Card,47911
+B-27056,67090,-908,6,Furniture,Office Chairs,Net Banking,11182
+B-27056,727,100,1,Clothing,Kurtas,Credit Card,727
+B-27057,2694,-198,4,Clothing,Kurtas,UPI,674
+B-27057,39498,7783,6,Electronics,Headphones,Debit Card,6583
+B-27057,62323,-1679,5,Electronics,Smartphones,EMI,12465
+B-27057,104382,1024,2,Electronics,Gaming Consoles,Credit Card,52191
+B-27057,110715,11100,4,Furniture,Bookshelves,UPI,27679
+B-27058,30663,6710,6,Clothing,Dresses,Cash on Delivery,5111
+B-27058,28365,2227,6,Furniture,Study Tables,Debit Card,4728
+B-27058,120652,1068,7,Electronics,Smart Watches,EMI,17236
+B-27058,60369,4492,8,Electronics,Gaming Consoles,UPI,7546
+B-27059,528,19,2,Clothing,T-shirts,Cash on Delivery,264
+B-27059,4018,1046,1,Clothing,Footwear,Debit Card,4018
+B-27059,127683,3150,2,Electronics,Cameras,Net Banking,63842
+B-27060,61032,8545,2,Electronics,Headphones,Credit Card,30516
+B-27061,75893,15082,6,Electronics,Gaming Consoles,Net Banking,12649
+B-27061,8211,488,2,Clothing,T-shirts,Net Banking,4106
+B-27061,32878,7997,8,Clothing,Jeans,Debit Card,4110
+B-27062,60258,1082,5,Furniture,Bookshelves,Cash on Delivery,12052
+B-27062,10912,1621,4,Clothing,T-shirts,Debit Card,2728
+B-27062,27632,-1464,8,Clothing,Kurtas,Credit Card,3454
+B-27063,101412,1715,8,Furniture,Sofas,Debit Card,12677
+B-27063,185600,42276,7,Furniture,Sofas,Cash on Delivery,26514
+B-27064,4773,616,1,Clothing,Jackets,Debit Card,4773
+B-27064,24154,3722,1,Electronics,Headphones,UPI,24154
+B-27064,24930,3157,8,Clothing,T-shirts,Cash on Delivery,3116
+B-27065,10770,2543,2,Electronics,Laptops,Cash on Delivery,5385
+B-27065,137297,1408,3,Electronics,Gaming Consoles,Net Banking,45766
+B-27066,99986,25580,7,Furniture,Sofas,Debit Card,14284
+B-27066,3410,391,3,Furniture,Office Chairs,Cash on Delivery,1137
+B-27067,5981,1407,8,Clothing,Footwear,Net Banking,748
+B-27067,1614,223,1,Clothing,Dresses,Net Banking,1614
+B-27068,33132,2827,7,Clothing,Dresses,Credit Card,4733
+B-27068,5194,364,1,Electronics,Headphones,EMI,5194
+B-27069,5654,490,3,Clothing,Footwear,UPI,1885
+B-27069,19195,1297,4,Clothing,Dresses,Credit Card,4799
+B-27069,4159,132,3,Clothing,Dresses,Debit Card,1386
+B-27070,103015,10555,5,Electronics,Smart Watches,UPI,20603
+B-27071,3400,652,1,Clothing,Footwear,UPI,3400
+B-27071,125817,14736,3,Electronics,Smart Watches,EMI,41939
+B-27071,8904,721,1,Furniture,Bookshelves,Debit Card,8904
+B-27072,2412,438,3,Clothing,Kurtas,UPI,804
+B-27072,122408,29841,5,Furniture,Bookshelves,Credit Card,24482
+B-27073,263889,-18914,8,Electronics,Laptops,Debit Card,32986
+B-27073,15154,3052,6,Clothing,Kurtas,Debit Card,2526
+B-27073,4029,521,2,Clothing,Jeans,UPI,2015
+B-27074,120963,10876,5,Electronics,Laptops,Credit Card,24193
+B-27074,35764,2755,8,Clothing,T-shirts,EMI,4471
+B-27074,22622,-1408,3,Furniture,Bookshelves,Cash on Delivery,7541
+B-27075,5054,807,5,Clothing,Jeans,Cash on Delivery,1011
+B-27075,19675,2264,2,Electronics,Cameras,Net Banking,9838
+B-27076,168010,19554,8,Furniture,Bookshelves,EMI,21001
+B-27076,85424,418,2,Electronics,Cameras,Debit Card,42712
+B-27076,48869,6308,5,Furniture,Bookshelves,Debit Card,9774
+B-27077,229127,61593,4,Electronics,Gaming Consoles,Debit Card,57282
+B-27077,109739,19040,8,Furniture,Study Tables,Cash on Delivery,13717
+B-27077,24839,5708,8,Clothing,Kurtas,Credit Card,3105
+B-27077,49888,8328,6,Electronics,Smartphones,Debit Card,8315
+B-27077,198103,-10584,6,Electronics,Gaming Consoles,Debit Card,33017
+B-27078,35286,-2413,2,Electronics,Smart Watches,Debit Card,17643
+B-27079,2702,409,1,Clothing,Jackets,Debit Card,2702
+B-27079,185904,7538,8,Furniture,Office Chairs,UPI,23238
+B-27079,365,-20,1,Clothing,T-shirts,Debit Card,365
+B-27079,268608,17224,4,Electronics,Smart Watches,Credit Card,67152
+B-27079,22275,1649,8,Clothing,Footwear,Cash on Delivery,2784
+B-27080,74610,-4034,6,Electronics,Headphones,EMI,12435
+B-27080,203654,11,3,Electronics,Headphones,EMI,67885
+B-27080,15415,-25,3,Clothing,Jackets,Cash on Delivery,5138
+B-27081,185490,35315,7,Electronics,Laptops,Cash on Delivery,26499
+B-27081,43099,5632,6,Furniture,Study Tables,Credit Card,7183
+B-27082,23145,3070,7,Clothing,Kurtas,UPI,3306
+B-27082,10732,874,7,Clothing,Kurtas,Net Banking,1533
+B-27082,25761,4410,6,Furniture,Sofas,Credit Card,4294
+B-27083,103249,6011,4,Furniture,Storage Cabinets,Debit Card,25812
+B-27083,25663,-1091,7,Clothing,Jackets,Cash on Delivery,3666
+B-27083,47780,3100,1,Electronics,Laptops,Net Banking,47780
+B-27083,8540,341,1,Furniture,Storage Cabinets,Debit Card,8540
+B-27083,10186,1476,1,Furniture,Sofas,Credit Card,10186
+B-27084,72837,13973,7,Furniture,Study Tables,EMI,10405
+B-27084,200536,-3468,4,Electronics,Headphones,Cash on Delivery,50134
+B-27084,157253,5636,7,Electronics,Laptops,EMI,22465
+B-27085,239495,54468,4,Electronics,Smart Watches,EMI,59874
+B-27085,547503,132914,8,Electronics,Cameras,Credit Card,68438
+B-27085,3394,149,1,Clothing,T-shirts,Cash on Delivery,3394
+B-27086,43936,7799,5,Electronics,Gaming Consoles,Credit Card,8787
+B-27086,13442,1837,4,Clothing,Footwear,EMI,3361
+B-27086,43040,2420,4,Furniture,Sofas,Credit Card,10760
+B-27086,13943,-344,1,Furniture,Study Tables,Cash on Delivery,13943
+B-27087,80286,15000,6,Furniture,Bookshelves,Credit Card,13381
+B-27087,15362,974,6,Electronics,Headphones,Credit Card,2560
+B-27088,36699,584,2,Electronics,Laptops,Net Banking,18350
+B-27089,9386,-578,2,Clothing,Footwear,EMI,4693
+B-27089,34986,1580,5,Furniture,Desk Lamps,UPI,6997
+B-27089,66796,9716,5,Electronics,Gaming Consoles,Cash on Delivery,13359
+B-27090,396255,3752,6,Electronics,Smart Watches,Net Banking,66043
+B-27090,22433,1814,6,Clothing,Footwear,Credit Card,3739
+B-27090,104221,22070,5,Electronics,Smartphones,UPI,20844
+B-27091,3211,451,5,Clothing,Kurtas,UPI,642
+B-27091,21727,723,6,Clothing,Jeans,UPI,3621
+B-27091,33158,434,1,Electronics,Gaming Consoles,Cash on Delivery,33158
+B-27092,201622,3157,3,Electronics,Smartphones,Credit Card,67207
+B-27092,8466,2264,2,Clothing,Jackets,EMI,4233
+B-27092,16800,2877,6,Clothing,Jackets,Credit Card,2800
+B-27093,121042,6341,5,Electronics,Smartphones,EMI,24208
+B-27093,34236,6190,2,Furniture,Desk Lamps,UPI,17118
+B-27093,3407,858,1,Clothing,Jackets,Net Banking,3407
+B-27093,89192,7381,8,Electronics,Gaming Consoles,UPI,11149
+B-27094,49639,8413,2,Furniture,Study Tables,EMI,24820
+B-27094,119843,30511,8,Furniture,Desk Lamps,UPI,14980
+B-27094,1584,410,3,Clothing,Jackets,Debit Card,528
+B-27095,75927,19163,6,Electronics,Smart Watches,Cash on Delivery,12655
+B-27095,1456,262,4,Clothing,Jeans,Cash on Delivery,364
+B-27096,10497,2439,4,Clothing,Dresses,Net Banking,2624
+B-27096,126133,-6748,2,Electronics,Laptops,Credit Card,63067
+B-27096,82151,-4301,8,Electronics,Gaming Consoles,Net Banking,10269
+B-27097,26440,6943,2,Electronics,Smart Watches,Debit Card,13220
+B-27097,187581,-4245,7,Furniture,Office Chairs,Debit Card,26797
+B-27097,13249,238,4,Furniture,Desk Lamps,Net Banking,3312
+B-27097,28405,62,6,Clothing,Footwear,Cash on Delivery,4734
+B-27098,102266,20914,6,Furniture,Desk Lamps,Net Banking,17044
+B-27098,7061,1145,5,Clothing,Jackets,Credit Card,1412
+B-27098,130760,31995,5,Electronics,Cameras,Net Banking,26152
+B-27098,81108,473,2,Electronics,Laptops,Debit Card,40554
+B-27099,22876,1655,1,Electronics,Smartphones,Credit Card,22876
+B-27099,13367,1935,4,Clothing,Jackets,EMI,3342
+B-27099,146740,5056,6,Furniture,Storage Cabinets,EMI,24457
+B-27100,146619,20939,2,Electronics,Smartphones,Cash on Delivery,73310
+B-27100,3497,626,2,Clothing,T-shirts,UPI,1749
+B-27100,383363,-17855,6,Electronics,Laptops,Credit Card,63894
+B-27101,54744,572,3,Electronics,Headphones,Net Banking,18248
+B-27101,352971,78781,6,Electronics,Cameras,Credit Card,58829
+B-27101,3721,914,3,Clothing,Dresses,UPI,1240
+B-27102,64107,-3445,4,Electronics,Laptops,Cash on Delivery,16027
+B-27103,2223,584,2,Clothing,T-shirts,Net Banking,1112
+B-27103,5545,-315,2,Clothing,Footwear,Credit Card,2773
+B-27103,417155,-20311,8,Electronics,Gaming Consoles,Credit Card,52144
+B-27104,107375,2192,4,Furniture,Storage Cabinets,Net Banking,26844
+B-27104,261861,53088,6,Electronics,Gaming Consoles,Cash on Delivery,43644
+B-27105,170389,35962,7,Furniture,Study Tables,Credit Card,24341
+B-27105,2539,583,3,Clothing,Footwear,UPI,846
+B-27106,243258,37429,4,Electronics,Gaming Consoles,UPI,60815
+B-27106,237440,38718,4,Electronics,Cameras,Net Banking,59360
+B-27106,15672,453,1,Electronics,Cameras,Net Banking,15672
+B-27107,86512,13990,6,Furniture,Desk Lamps,Cash on Delivery,14419
+B-27108,27047,20,6,Clothing,Kurtas,Net Banking,4508
+B-27108,158391,38018,3,Electronics,Gaming Consoles,UPI,52797
+B-27108,15956,858,6,Electronics,Gaming Consoles,Cash on Delivery,2659
+B-27109,10383,-445,3,Clothing,T-shirts,Net Banking,3461
+B-27109,433276,57569,6,Electronics,Laptops,Net Banking,72213
+B-27109,6449,586,2,Clothing,Jackets,EMI,3225
+B-27110,101710,2172,7,Electronics,Headphones,EMI,14530
+B-27110,12111,-504,1,Furniture,Bookshelves,Net Banking,12111
+B-27111,111412,6538,5,Furniture,Desk Lamps,Cash on Delivery,22282
+B-27111,5119,840,2,Clothing,Jackets,EMI,2560
+B-27111,48386,-3584,3,Electronics,Headphones,Net Banking,16129
+B-27111,80643,1369,4,Furniture,Sofas,Net Banking,20161
+B-27112,43338,263,3,Furniture,Storage Cabinets,Debit Card,14446
+B-27112,12904,2690,7,Clothing,Jeans,Cash on Delivery,1843
+B-27112,6368,77,3,Clothing,Jackets,Net Banking,2123
+B-27113,22352,3726,1,Electronics,Cameras,Net Banking,22352
+B-27113,104547,19255,5,Furniture,Sofas,Credit Card,20909
+B-27113,1561,199,1,Clothing,Jackets,Net Banking,1561
+B-27113,42754,-1894,8,Clothing,Footwear,UPI,5344
+B-27114,40094,138,1,Electronics,Laptops,Cash on Delivery,40094
+B-27114,29696,5214,6,Electronics,Cameras,EMI,4949
+B-27114,4112,253,1,Clothing,T-shirts,Cash on Delivery,4112
+B-27115,29572,5315,1,Electronics,Gaming Consoles,Net Banking,29572
+B-27115,47519,7376,1,Electronics,Laptops,Net Banking,47519
+B-27115,199247,17599,6,Electronics,Headphones,Cash on Delivery,33208
+B-27116,179796,10179,5,Electronics,Smart Watches,UPI,35959
+B-27117,21592,-231,1,Furniture,Desk Lamps,EMI,21592
+B-27117,31234,7760,6,Clothing,Jeans,Debit Card,5206
+B-27117,30449,7158,1,Electronics,Cameras,Net Banking,30449
+B-27117,73400,9515,3,Furniture,Office Chairs,Credit Card,24467
+B-27118,19756,4210,1,Furniture,Office Chairs,Credit Card,19756
+B-27118,10750,-55,4,Furniture,Storage Cabinets,Net Banking,2688
+B-27118,16696,3096,4,Clothing,Dresses,UPI,4174
+B-27118,22844,3237,7,Clothing,Kurtas,Credit Card,3263
+B-27119,112281,-4127,8,Furniture,Storage Cabinets,EMI,14035
+B-27120,187326,49050,7,Electronics,Gaming Consoles,Cash on Delivery,26761
+B-27120,4748,-150,5,Electronics,Headphones,EMI,950
+B-27120,39981,1207,3,Furniture,Office Chairs,Debit Card,13327
+B-27120,18220,1118,7,Clothing,Footwear,Credit Card,2603
+B-27120,66145,-2623,3,Furniture,Office Chairs,EMI,22048
+B-27121,51562,1309,2,Electronics,Laptops,Credit Card,25781
+B-27121,5873,-329,4,Clothing,Kurtas,Cash on Delivery,1468
+B-27121,109958,23757,4,Electronics,Headphones,UPI,27490
+B-27122,118173,31066,3,Electronics,Laptops,UPI,39391
+B-27122,14901,-406,6,Clothing,Jeans,Net Banking,2484
+B-27122,390023,-8134,6,Electronics,Gaming Consoles,Cash on Delivery,65004
+B-27123,139030,31786,6,Furniture,Storage Cabinets,EMI,23172
+B-27123,224211,11980,5,Electronics,Smartphones,Cash on Delivery,44842
+B-27123,11024,627,3,Clothing,Jackets,Credit Card,3675
+B-27123,140188,24716,6,Electronics,Cameras,Credit Card,23365
+B-27124,129826,34109,6,Electronics,Smart Watches,Cash on Delivery,21638
+B-27124,3566,608,1,Clothing,Footwear,Credit Card,3566
+B-27124,12020,-490,1,Furniture,Office Chairs,EMI,12020
+B-27124,8821,1136,2,Clothing,Kurtas,Debit Card,4411
+B-27125,9244,-250,8,Clothing,Jeans,Credit Card,1156
+B-27125,117719,-2491,2,Electronics,Laptops,Debit Card,58860
+B-27125,200584,-6527,8,Furniture,Study Tables,Cash on Delivery,25073
+B-27125,39473,9431,7,Electronics,Laptops,EMI,5639
+B-27125,8045,-368,2,Clothing,Jeans,Credit Card,4023
+B-27126,20624,5087,5,Clothing,Kurtas,Net Banking,4125
+B-27126,9379,1985,5,Clothing,Jeans,UPI,1876
+B-27126,554760,77176,8,Electronics,Laptops,Net Banking,69345
+B-27126,6433,482,1,Furniture,Office Chairs,UPI,6433
+B-27126,6371,-430,1,Electronics,Laptops,Debit Card,6371
+B-27127,42126,10039,2,Furniture,Study Tables,EMI,21063
+B-27127,72438,1230,2,Electronics,Headphones,Debit Card,36219
+B-27127,10156,2504,6,Clothing,Jeans,Debit Card,1693
+B-27128,351867,20903,7,Electronics,Gaming Consoles,Net Banking,50267
+B-27128,6185,572,7,Clothing,Dresses,Net Banking,884
+B-27128,499076,111441,7,Electronics,Cameras,Net Banking,71297
+B-27128,19106,4467,2,Electronics,Headphones,UPI,9553
+B-27129,5167,305,2,Clothing,Jackets,Net Banking,2584
+B-27129,120899,6551,6,Furniture,Storage Cabinets,UPI,20150
+B-27129,111291,7916,5,Electronics,Headphones,Net Banking,22258
+B-27129,1478,378,4,Clothing,T-shirts,Net Banking,370
+B-27130,57530,2017,1,Electronics,Cameras,Debit Card,57530
+B-27130,2629,-181,3,Clothing,T-shirts,UPI,876
+B-27130,38817,-2827,4,Furniture,Sofas,Debit Card,9704
+B-27131,130563,21872,5,Furniture,Sofas,Cash on Delivery,26113
+B-27131,23873,-1420,4,Furniture,Bookshelves,Credit Card,5968
+B-27131,1657,231,1,Clothing,Jeans,Credit Card,1657
+B-27132,4853,-145,1,Clothing,T-shirts,Debit Card,4853
+B-27132,195349,-3663,3,Electronics,Smartphones,EMI,65116
+B-27132,16307,2161,2,Furniture,Storage Cabinets,Debit Card,8154
+B-27132,28886,532,6,Electronics,Smart Watches,EMI,4814
+B-27133,32479,-2302,8,Clothing,T-shirts,Debit Card,4060
+B-27133,241005,-10055,4,Electronics,Headphones,EMI,60251
+B-27133,2695,276,2,Clothing,Dresses,Cash on Delivery,1348
+B-27134,18228,3433,3,Furniture,Storage Cabinets,Debit Card,6076
+B-27134,11214,-279,6,Clothing,Jackets,Net Banking,1869
+B-27134,18521,-1016,2,Furniture,Sofas,Net Banking,9261
+B-27134,8195,527,7,Clothing,Kurtas,Debit Card,1171
+B-27135,63171,9322,7,Furniture,Sofas,Cash on Delivery,9024
+B-27135,17195,4310,2,Furniture,Study Tables,UPI,8598
+B-27135,326993,37947,8,Electronics,Headphones,Debit Card,40874
+B-27136,32606,-1411,8,Clothing,Jackets,Credit Card,4076
+B-27136,208209,14036,7,Electronics,Smartphones,UPI,29744
+B-27136,298078,-4580,5,Electronics,Headphones,Net Banking,59616
+B-27137,26627,4352,6,Clothing,Jackets,Net Banking,4438
+B-27137,435259,82482,8,Electronics,Smartphones,Cash on Delivery,54407
+B-27137,67665,6576,3,Furniture,Office Chairs,Cash on Delivery,22555
+B-27138,7268,1033,2,Clothing,T-shirts,Net Banking,3634
+B-27139,30310,830,6,Clothing,Kurtas,Credit Card,5052
+B-27139,38182,8554,8,Clothing,Jackets,Credit Card,4773
+B-27139,91060,3666,6,Furniture,Desk Lamps,UPI,15177
+B-27139,6270,247,1,Furniture,Storage Cabinets,Net Banking,6270
+B-27139,54489,-3616,4,Furniture,Study Tables,EMI,13622
+B-27140,118615,-3581,7,Furniture,Sofas,UPI,16945
+B-27140,27170,836,6,Clothing,Footwear,Cash on Delivery,4528
+B-27141,33629,5960,6,Electronics,Laptops,Debit Card,5605
+B-27141,9602,387,5,Clothing,T-shirts,EMI,1920
+B-27141,20002,3411,1,Electronics,Cameras,Debit Card,20002
+B-27141,330869,62693,6,Electronics,Headphones,UPI,55145
+B-27142,43051,-491,3,Electronics,Laptops,EMI,14350
+B-27142,86259,-1038,4,Furniture,Bookshelves,Credit Card,21565
+B-27142,437055,19879,6,Electronics,Headphones,Credit Card,72843
+B-27143,4865,781,3,Clothing,Footwear,Cash on Delivery,1622
+B-27143,37159,8019,1,Electronics,Smart Watches,UPI,37159
+B-27144,159018,41836,6,Electronics,Cameras,EMI,26503
+B-27144,3894,49,1,Clothing,Footwear,EMI,3894
+B-27144,219210,-11214,6,Electronics,Gaming Consoles,EMI,36535
+B-27145,214470,46693,4,Electronics,Laptops,Credit Card,53618
+B-27145,8172,1420,3,Clothing,T-shirts,Cash on Delivery,2724
+B-27145,170618,18040,4,Electronics,Smartphones,Debit Card,42655
+B-27146,3231,606,1,Clothing,Jeans,Credit Card,3231
+B-27146,61120,-553,4,Furniture,Storage Cabinets,UPI,15280
+B-27146,78949,17052,7,Electronics,Gaming Consoles,UPI,11278
+B-27147,35600,2025,7,Clothing,Jackets,Net Banking,5086
+B-27147,451,9,1,Clothing,Jackets,Debit Card,451
+B-27148,286190,38327,5,Electronics,Gaming Consoles,EMI,57238
+B-27148,19609,1449,1,Furniture,Study Tables,Cash on Delivery,19609
+B-27148,41872,-2107,2,Furniture,Study Tables,UPI,20936
+B-27149,23631,3513,4,Furniture,Storage Cabinets,Net Banking,5908
+B-27149,67494,10035,2,Electronics,Smartphones,Cash on Delivery,33747
+B-27149,72052,-3709,4,Electronics,Smart Watches,EMI,18013
+B-27149,170822,20131,7,Furniture,Storage Cabinets,Debit Card,24403
+B-27150,58269,-4148,3,Furniture,Bookshelves,EMI,19423
+B-27150,22097,4362,8,Furniture,Bookshelves,Net Banking,2762
+B-27150,22965,4695,3,Furniture,Office Chairs,UPI,7655
+B-27150,223375,-12377,7,Electronics,Laptops,Debit Card,31911
+B-27150,122230,26975,2,Electronics,Laptops,Debit Card,61115
+B-27151,17533,4396,5,Furniture,Desk Lamps,Credit Card,3507
+B-27151,7615,-496,2,Clothing,Footwear,Net Banking,3808
+B-27151,11404,1483,5,Furniture,Sofas,UPI,2281
+B-27152,32533,4153,2,Electronics,Smart Watches,Net Banking,16267
+B-27152,25792,3823,2,Furniture,Sofas,Net Banking,12896
+B-27152,142777,4171,6,Furniture,Desk Lamps,Debit Card,23796
+B-27153,881,227,1,Clothing,Jeans,EMI,881
+B-27153,131491,18001,3,Electronics,Laptops,Cash on Delivery,43830
+B-27153,1011,154,1,Clothing,Jeans,UPI,1011
+B-27154,30238,7187,1,Electronics,Smart Watches,Credit Card,30238
+B-27154,7964,404,3,Furniture,Storage Cabinets,Credit Card,2655
+B-27154,33075,1304,2,Furniture,Study Tables,Debit Card,16538
+B-27155,21239,2373,1,Electronics,Smartphones,Debit Card,21239
+B-27155,3622,852,5,Clothing,Dresses,Debit Card,724
+B-27156,11656,-588,3,Clothing,Footwear,Net Banking,3885
+B-27156,15353,1792,7,Clothing,Kurtas,UPI,2193
+B-27156,1133,227,2,Clothing,Jackets,Net Banking,567
+B-27156,13798,-60,5,Clothing,Footwear,Net Banking,2760
+B-27157,145861,30271,2,Electronics,Cameras,Credit Card,72931
+B-27157,229649,-5299,5,Electronics,Smart Watches,UPI,45930
+B-27157,96971,19972,4,Furniture,Desk Lamps,Cash on Delivery,24243
+B-27157,71313,56,3,Furniture,Bookshelves,EMI,23771
+B-27158,17747,-729,6,Clothing,Jeans,Net Banking,2958
+B-27158,280027,-395,5,Electronics,Cameras,Debit Card,56005
+B-27159,12809,-569,6,Electronics,Headphones,Cash on Delivery,2135
+B-27159,139106,-1471,8,Electronics,Cameras,Debit Card,17388
+B-27159,11139,2696,7,Furniture,Desk Lamps,Credit Card,1591
+B-27160,149024,14417,7,Furniture,Study Tables,Credit Card,21289
+B-27160,7324,476,3,Clothing,Dresses,UPI,2441
+B-27160,45360,17,4,Furniture,Office Chairs,EMI,11340
+B-27160,112025,28020,6,Furniture,Sofas,Net Banking,18671
+B-27161,477702,47957,7,Electronics,Smart Watches,Net Banking,68243
+B-27161,107187,13102,4,Electronics,Cameras,Cash on Delivery,26797
+B-27161,138686,5367,3,Electronics,Gaming Consoles,Debit Card,46229
+B-27162,17619,610,4,Furniture,Sofas,EMI,4405
+B-27162,263307,-1554,7,Electronics,Headphones,EMI,37615
+B-27162,16776,486,1,Furniture,Office Chairs,Debit Card,16776
+B-27162,37686,-1599,8,Clothing,Dresses,Cash on Delivery,4711
+B-27163,108464,6101,3,Electronics,Cameras,Net Banking,36155
+B-27163,3998,870,5,Clothing,Jackets,Credit Card,800
+B-27163,20712,977,7,Clothing,T-shirts,EMI,2959
+B-27164,21728,4870,8,Clothing,Kurtas,Debit Card,2716
+B-27164,383200,73103,6,Electronics,Headphones,Net Banking,63867
+B-27165,2742,214,1,Clothing,Dresses,Credit Card,2742
+B-27165,48200,5049,1,Electronics,Laptops,EMI,48200
+B-27165,23690,3803,4,Furniture,Study Tables,EMI,5923
+B-27166,199553,52109,7,Furniture,Bookshelves,Credit Card,28508
+B-27166,385193,-10971,6,Electronics,Gaming Consoles,Debit Card,64199
+B-27166,27984,-898,3,Furniture,Storage Cabinets,Credit Card,9328
+B-27167,17845,4746,5,Clothing,Footwear,UPI,3569
+B-27167,344298,52488,5,Electronics,Cameras,UPI,68860
+B-27167,41321,2423,2,Furniture,Study Tables,Net Banking,20661
+B-27168,14862,1579,1,Furniture,Study Tables,Debit Card,14862
+B-27168,50602,9257,2,Furniture,Desk Lamps,EMI,25301
+B-27169,275335,25320,6,Electronics,Headphones,EMI,45889
+B-27169,463416,67964,8,Electronics,Cameras,Net Banking,57927
+B-27169,28316,526,6,Furniture,Bookshelves,Cash on Delivery,4719
+B-27169,54345,7429,3,Electronics,Laptops,Net Banking,18115
+B-27170,36809,-933,6,Furniture,Sofas,Debit Card,6135
+B-27171,99748,15590,6,Furniture,Study Tables,Debit Card,16625
+B-27171,66087,-1411,1,Electronics,Smartphones,Credit Card,66087
+B-27171,113596,29960,2,Electronics,Headphones,EMI,56798
+B-27172,138070,6718,3,Electronics,Gaming Consoles,Net Banking,46023
+B-27172,348803,-21799,6,Electronics,Gaming Consoles,Cash on Delivery,58134
+B-27172,2443,396,3,Clothing,Jackets,Debit Card,814
+B-27172,14909,2530,4,Clothing,Kurtas,Cash on Delivery,3727
+B-27172,35687,-1272,2,Electronics,Gaming Consoles,Net Banking,17844
+B-27173,6221,1478,2,Clothing,Footwear,EMI,3111
+B-27173,616,105,1,Furniture,Study Tables,UPI,616
+B-27173,59131,15219,6,Furniture,Study Tables,Credit Card,9855
+B-27174,2430,446,1,Furniture,Sofas,Net Banking,2430
+B-27174,43011,2383,4,Furniture,Storage Cabinets,Credit Card,10753
+B-27174,15878,-995,7,Clothing,Jackets,Debit Card,2268
+B-27174,104815,8087,7,Furniture,Bookshelves,UPI,14974
+B-27175,68159,17775,2,Electronics,Gaming Consoles,Credit Card,34080
+B-27175,36149,4240,2,Electronics,Laptops,EMI,18075
+B-27175,107425,16186,3,Electronics,Laptops,Net Banking,35808
+B-27176,21508,2879,3,Furniture,Office Chairs,Credit Card,7169
+B-27176,103864,15025,2,Electronics,Smart Watches,Net Banking,51932
+B-27176,139861,20057,6,Electronics,Headphones,EMI,23310
+B-27176,53435,8993,4,Furniture,Desk Lamps,Cash on Delivery,13359
+B-27177,24938,5867,8,Clothing,Jeans,Cash on Delivery,3117
+B-27177,173262,10925,8,Furniture,Bookshelves,UPI,21658
+B-27177,160884,22314,6,Furniture,Bookshelves,Debit Card,26814
+B-27178,190441,8265,3,Electronics,Laptops,UPI,63480
+B-27178,31228,2340,2,Furniture,Storage Cabinets,Cash on Delivery,15614
+B-27178,413971,50967,7,Electronics,Smartphones,UPI,59139
+B-27179,19959,-1591,1,Furniture,Desk Lamps,Credit Card,19959
+B-27179,48156,6968,2,Furniture,Office Chairs,EMI,24078
+B-27179,34037,3502,7,Clothing,Footwear,Credit Card,4862
+B-27179,1254,39,1,Clothing,Jeans,Credit Card,1254
+B-27179,36410,9789,7,Clothing,Dresses,Cash on Delivery,5201
+B-27180,5935,744,5,Clothing,Kurtas,Cash on Delivery,1187
+B-27180,4988,1080,7,Clothing,Jackets,Cash on Delivery,713
+B-27181,102005,-5173,4,Furniture,Study Tables,Credit Card,25501
+B-27181,25316,-187,5,Clothing,Footwear,EMI,5063
+B-27181,37879,6761,8,Clothing,T-shirts,Debit Card,4735
+B-27182,7847,-206,2,Furniture,Desk Lamps,Credit Card,3924
+B-27183,112821,185,8,Furniture,Sofas,UPI,14103
+B-27183,4285,-281,2,Clothing,Dresses,Debit Card,2143
+B-27183,87550,4855,3,Electronics,Gaming Consoles,Debit Card,29183
+B-27183,185885,29486,3,Electronics,Cameras,UPI,61962
+B-27183,130816,30148,8,Furniture,Office Chairs,EMI,16352
+B-27184,115541,30042,5,Furniture,Study Tables,Credit Card,23108
+B-27184,147687,28574,2,Electronics,Laptops,EMI,73844
+B-27184,206209,16097,3,Electronics,Headphones,UPI,68736
+B-27184,6145,1364,1,Furniture,Desk Lamps,UPI,6145
+B-27185,10107,1479,4,Furniture,Study Tables,UPI,2527
+B-27185,10643,1272,2,Clothing,T-shirts,UPI,5322
+B-27185,153815,34349,3,Electronics,Headphones,UPI,51272
+B-27186,148167,-9665,6,Furniture,Bookshelves,Cash on Delivery,24695
+B-27186,22248,494,5,Clothing,Jackets,Cash on Delivery,4450
+B-27186,10734,1756,8,Furniture,Sofas,Credit Card,1342
+B-27187,56561,1433,2,Electronics,Laptops,UPI,28281
+B-27187,27484,3897,4,Furniture,Bookshelves,Debit Card,6871
+B-27187,3221,-197,8,Clothing,Dresses,EMI,403
+B-27188,199291,29121,7,Furniture,Study Tables,UPI,28470
+B-27188,56785,11346,2,Furniture,Study Tables,UPI,28393
+B-27188,129643,24398,7,Furniture,Office Chairs,Credit Card,18520
+B-27189,129360,-3598,5,Furniture,Desk Lamps,Cash on Delivery,25872
+B-27189,9184,-109,3,Clothing,Jackets,Net Banking,3061
+B-27189,69703,15522,1,Electronics,Smartphones,Cash on Delivery,69703
+B-27190,5279,-390,2,Clothing,Kurtas,Debit Card,2640
+B-27190,99881,-5100,2,Electronics,Gaming Consoles,UPI,49941
+B-27190,354831,84365,6,Electronics,Cameras,Cash on Delivery,59139
+B-27190,150072,25510,3,Electronics,Smart Watches,UPI,50024
+B-27191,237903,29820,4,Electronics,Cameras,Credit Card,59476
+B-27191,55628,14389,8,Electronics,Laptops,EMI,6954
+B-27191,19489,1969,6,Clothing,Dresses,Debit Card,3248
+B-27191,270166,20818,7,Electronics,Smart Watches,UPI,38595
+B-27192,35207,6792,7,Clothing,T-shirts,Net Banking,5030
+B-27192,101624,-950,2,Electronics,Gaming Consoles,Debit Card,50812
+B-27193,78264,19107,7,Electronics,Headphones,Debit Card,11181
+B-27193,4328,499,2,Clothing,T-shirts,Cash on Delivery,2164
+B-27193,6469,124,2,Clothing,Dresses,Net Banking,3235
+B-27194,120616,27672,5,Furniture,Desk Lamps,Net Banking,24123
+B-27194,24638,-1498,4,Furniture,Bookshelves,Debit Card,6160
+B-27195,30849,2681,3,Electronics,Gaming Consoles,Credit Card,10283
+B-27195,17623,1899,4,Furniture,Sofas,Net Banking,4406
+B-27195,48796,-2,7,Electronics,Gaming Consoles,Debit Card,6971
+B-27196,20480,4397,5,Furniture,Desk Lamps,Credit Card,4096
+B-27196,1622,288,7,Clothing,Jeans,Cash on Delivery,232
+B-27196,139149,36374,6,Furniture,Bookshelves,Debit Card,23192
+B-27197,6119,1095,3,Clothing,Dresses,Debit Card,2040
+B-27197,2261,103,1,Clothing,Footwear,Net Banking,2261
+B-27197,67513,11103,3,Furniture,Desk Lamps,Net Banking,22504
+B-27197,441210,6837,8,Electronics,Smartphones,Debit Card,55151
+B-27197,1286,322,1,Clothing,Jackets,Cash on Delivery,1286
+B-27198,131167,-333,8,Electronics,Cameras,Net Banking,16396
+B-27198,202811,28081,3,Electronics,Smartphones,UPI,67604
+B-27199,5015,1270,1,Clothing,Jackets,Cash on Delivery,5015
+B-27199,8430,1989,1,Furniture,Bookshelves,UPI,8430
+B-27199,143659,38186,3,Electronics,Laptops,Credit Card,47886
+B-27199,448512,43192,8,Electronics,Gaming Consoles,Cash on Delivery,56064
+B-27199,175762,-11243,6,Furniture,Sofas,Credit Card,29294
+B-27200,52754,11835,3,Furniture,Study Tables,Credit Card,17585
+B-27200,60362,5219,6,Furniture,Bookshelves,EMI,10060
+B-27200,3686,850,2,Clothing,Footwear,UPI,1843
+B-27201,29028,-1848,7,Clothing,Jeans,EMI,4147
+B-27201,38075,196,5,Furniture,Bookshelves,Net Banking,7615
+B-27202,107407,18813,2,Electronics,Gaming Consoles,UPI,53704
+B-27202,220086,3055,8,Furniture,Bookshelves,Debit Card,27511
+B-27202,87642,9408,8,Furniture,Study Tables,Cash on Delivery,10955
+B-27202,76508,-3520,8,Furniture,Office Chairs,UPI,9564
+B-27203,13187,-619,5,Clothing,Jeans,Cash on Delivery,2637
+B-27203,9334,1191,2,Clothing,Dresses,Credit Card,4667
+B-27204,72652,18636,4,Electronics,Gaming Consoles,Net Banking,18163
+B-27204,25145,3569,2,Furniture,Study Tables,Cash on Delivery,12573
+B-27204,55957,-1941,6,Electronics,Cameras,UPI,9326
+B-27205,121162,30936,7,Furniture,Desk Lamps,Cash on Delivery,17309
+B-27205,36120,1519,7,Electronics,Smart Watches,Net Banking,5160
+B-27205,22571,-13,6,Clothing,Dresses,Cash on Delivery,3762
+B-27206,126110,9699,7,Electronics,Smartphones,UPI,18016
+B-27206,2720,-135,2,Clothing,Dresses,EMI,1360
+B-27207,21160,1753,3,Furniture,Study Tables,Net Banking,7053
+B-27207,202422,44265,5,Electronics,Cameras,EMI,40484
+B-27207,310255,-22366,8,Electronics,Headphones,EMI,38782
+B-27207,153873,5806,5,Electronics,Headphones,Credit Card,30775
+B-27207,5944,912,2,Clothing,T-shirts,Debit Card,2972
+B-27208,4886,-258,1,Furniture,Bookshelves,UPI,4886
+B-27208,353279,-10194,6,Electronics,Laptops,Debit Card,58880
+B-27208,7063,-397,5,Furniture,Storage Cabinets,Credit Card,1413
+B-27208,34887,6481,4,Electronics,Laptops,Debit Card,8722
+B-27209,32730,2598,8,Electronics,Smart Watches,Cash on Delivery,4091
+B-27209,11804,1059,2,Furniture,Sofas,Cash on Delivery,5902
+B-27210,26686,6949,7,Clothing,Dresses,Credit Card,3812
+B-27210,136034,8435,2,Electronics,Smart Watches,Cash on Delivery,68017
+B-27210,119894,28585,5,Furniture,Study Tables,Cash on Delivery,23979
+B-27211,49052,5517,6,Furniture,Desk Lamps,UPI,8175
+B-27211,31774,5594,8,Clothing,Kurtas,Cash on Delivery,3972
+B-27211,152801,32157,3,Electronics,Smartphones,EMI,50934
+B-27211,226508,-8257,5,Electronics,Laptops,Credit Card,45302
+B-27211,6612,725,2,Clothing,Jackets,Net Banking,3306
+B-27212,186969,40353,7,Furniture,Sofas,UPI,26710
+B-27212,257409,13662,5,Electronics,Laptops,Net Banking,51482
+B-27212,85730,-2436,5,Electronics,Smartphones,UPI,17146
+B-27213,38717,10173,8,Electronics,Laptops,EMI,4840
+B-27213,113880,3655,4,Furniture,Storage Cabinets,Net Banking,28470
+B-27213,12039,2138,3,Furniture,Bookshelves,EMI,4013
+B-27214,236089,55628,7,Electronics,Headphones,Credit Card,33727
+B-27214,256100,2933,4,Electronics,Cameras,Debit Card,64025
+B-27215,79048,14103,5,Furniture,Bookshelves,Net Banking,15810
+B-27215,231011,60880,7,Electronics,Gaming Consoles,Cash on Delivery,33002
+B-27215,77533,16062,5,Furniture,Bookshelves,Credit Card,15507
+B-27215,27551,323,7,Clothing,Kurtas,Cash on Delivery,3936
+B-27216,86564,-2931,5,Electronics,Laptops,EMI,17313
+B-27216,418493,112313,6,Electronics,Smartphones,Net Banking,69749
+B-27216,17212,4269,5,Clothing,Kurtas,UPI,3442
+B-27216,105410,28409,2,Electronics,Smart Watches,Credit Card,52705
+B-27216,25912,593,2,Furniture,Study Tables,Debit Card,12956
+B-27217,300343,-17938,6,Electronics,Gaming Consoles,Cash on Delivery,50057
+B-27217,8275,1716,2,Clothing,T-shirts,Debit Card,4138
+B-27217,18468,1297,1,Electronics,Smartphones,Net Banking,18468
+B-27218,83517,18990,5,Furniture,Office Chairs,Debit Card,16703
+B-27218,32517,1513,1,Electronics,Laptops,Net Banking,32517
+B-27218,4407,127,1,Clothing,Dresses,Credit Card,4407
+B-27219,27571,-1516,8,Clothing,Dresses,Net Banking,3446
+B-27219,16754,1782,5,Clothing,Dresses,Cash on Delivery,3351
+B-27219,14418,790,8,Furniture,Bookshelves,UPI,1802
+B-27220,350734,77881,8,Electronics,Headphones,Credit Card,43842
+B-27220,21476,4228,4,Furniture,Desk Lamps,Credit Card,5369
+B-27221,34157,1362,2,Furniture,Desk Lamps,EMI,17079
+B-27221,56353,-1577,3,Furniture,Desk Lamps,Debit Card,18784
+B-27222,4713,536,3,Clothing,Jeans,UPI,1571
+B-27222,193659,-9503,5,Electronics,Cameras,Cash on Delivery,38732
+B-27222,85529,19944,3,Electronics,Smartphones,Cash on Delivery,28510
+B-27223,26764,4168,4,Furniture,Office Chairs,Debit Card,6691
+B-27223,10290,2158,7,Electronics,Headphones,Cash on Delivery,1470
+B-27224,18903,-1197,4,Clothing,T-shirts,Net Banking,4726
+B-27224,95141,9521,4,Electronics,Gaming Consoles,Credit Card,23785
+B-27225,43352,-419,4,Electronics,Smart Watches,Cash on Delivery,10838
+B-27225,320582,-23598,7,Electronics,Cameras,Cash on Delivery,45797
+B-27225,384881,48723,8,Electronics,Gaming Consoles,Debit Card,48110
+B-27226,65856,5433,6,Electronics,Headphones,Cash on Delivery,10976
+B-27226,9683,2318,1,Furniture,Storage Cabinets,Credit Card,9683
+B-27227,274781,43743,7,Electronics,Gaming Consoles,EMI,39254
+B-27227,47192,5905,2,Electronics,Gaming Consoles,Debit Card,23596
+B-27227,427237,98124,7,Electronics,Gaming Consoles,Credit Card,61034
+B-27228,16247,2270,2,Furniture,Sofas,Credit Card,8124
+B-27228,4734,79,2,Clothing,Jeans,Debit Card,2367
+B-27228,32717,6753,2,Electronics,Headphones,Debit Card,16359
+B-27228,15513,973,2,Furniture,Study Tables,EMI,7757
+B-27228,85826,15128,2,Electronics,Cameras,Cash on Delivery,42913
+B-27229,17239,910,7,Clothing,Jackets,Cash on Delivery,2463
+B-27229,52173,4918,3,Furniture,Bookshelves,Credit Card,17391
+B-27229,143263,-10045,7,Furniture,Office Chairs,EMI,20466
+B-27230,18401,141,8,Furniture,Storage Cabinets,EMI,2300
+B-27230,126290,-1352,2,Electronics,Laptops,Cash on Delivery,63145
+B-27231,2805,21,1,Clothing,Kurtas,Net Banking,2805
+B-27231,19775,5136,4,Clothing,Jeans,Net Banking,4944
+B-27231,18975,2687,1,Furniture,Desk Lamps,EMI,18975
+B-27232,25224,3836,8,Electronics,Gaming Consoles,EMI,3153
+B-27232,82439,-6548,3,Furniture,Sofas,Cash on Delivery,27480
+B-27233,42492,3347,4,Electronics,Headphones,Cash on Delivery,10623
+B-27233,39197,8342,5,Electronics,Gaming Consoles,Credit Card,7839
+B-27233,46385,4952,3,Furniture,Desk Lamps,EMI,15462
+B-27233,95150,24200,5,Furniture,Bookshelves,Credit Card,19030
+B-27234,215111,29215,5,Electronics,Laptops,Cash on Delivery,43022
+B-27234,356831,79786,6,Electronics,Smartphones,Cash on Delivery,59472
+B-27234,56927,10444,8,Electronics,Smartphones,Net Banking,7116
+B-27235,159309,-11279,7,Furniture,Office Chairs,Net Banking,22758
+B-27235,30545,-1155,8,Clothing,T-shirts,EMI,3818
+B-27236,3680,593,1,Clothing,T-shirts,Debit Card,3680
+B-27236,194122,-12361,4,Electronics,Smartphones,EMI,48531
+B-27236,13756,1625,8,Clothing,T-shirts,EMI,1720
+B-27237,24526,-1581,6,Clothing,T-shirts,Cash on Delivery,4088
+B-27237,249270,32691,5,Electronics,Laptops,Debit Card,49854
+B-27237,460591,-7399,7,Electronics,Headphones,Debit Card,65799
+B-27237,136974,-2949,6,Electronics,Smart Watches,Debit Card,22829
+B-27238,3395,211,3,Furniture,Bookshelves,Cash on Delivery,1132
+B-27238,5787,1047,3,Clothing,Kurtas,Cash on Delivery,1929
+B-27238,233443,-6871,5,Electronics,Gaming Consoles,EMI,46689
+B-27239,187048,15664,7,Furniture,Bookshelves,Net Banking,26721
+B-27239,106391,-3166,7,Furniture,Bookshelves,Credit Card,15199
+B-27239,235569,43733,5,Electronics,Smart Watches,Credit Card,47114
+B-27239,15264,3885,4,Clothing,Dresses,Credit Card,3816
+B-27240,209519,52125,3,Electronics,Gaming Consoles,EMI,69840
+B-27240,101110,9225,2,Electronics,Headphones,EMI,50555
+B-27240,19846,2501,4,Clothing,Jeans,Cash on Delivery,4962
+B-27241,113678,-1382,2,Electronics,Gaming Consoles,UPI,56839
+B-27241,69925,14669,3,Furniture,Office Chairs,Debit Card,23308
+B-27241,49702,-1804,3,Furniture,Sofas,Net Banking,16567
+B-27242,10999,1302,3,Clothing,Dresses,UPI,3666
+B-27242,29735,-274,3,Furniture,Study Tables,UPI,9912
+B-27242,2425,273,2,Clothing,Dresses,Credit Card,1213
+B-27243,44565,-1482,2,Furniture,Office Chairs,Net Banking,22283
+B-27243,212205,4308,8,Furniture,Bookshelves,Cash on Delivery,26526
+B-27243,258930,-5855,5,Electronics,Laptops,Debit Card,51786
+B-27244,25347,1110,3,Furniture,Bookshelves,UPI,8449
+B-27244,103732,11399,4,Furniture,Bookshelves,Credit Card,25933
+B-27245,29876,6326,7,Furniture,Bookshelves,Cash on Delivery,4268
+B-27245,7941,1089,4,Clothing,Jeans,UPI,1985
+B-27245,69715,6257,6,Electronics,Smart Watches,Cash on Delivery,11619
+B-27246,59174,1227,5,Furniture,Office Chairs,Net Banking,11835
+B-27246,13879,2042,7,Clothing,Footwear,EMI,1983
+B-27246,1953,16,1,Clothing,Kurtas,Cash on Delivery,1953
+B-27247,8251,-6,2,Furniture,Bookshelves,EMI,4126
+B-27247,94046,10459,8,Electronics,Laptops,UPI,11756
+B-27247,172885,-842,8,Furniture,Bookshelves,UPI,21611
+B-27248,43204,397,7,Furniture,Bookshelves,Debit Card,6172
+B-27248,21638,5164,6,Furniture,Office Chairs,UPI,3606
+B-27249,14115,3667,6,Clothing,Dresses,EMI,2353
+B-27249,17248,681,6,Furniture,Study Tables,UPI,2875
+B-27249,1805,0,2,Clothing,Jeans,UPI,903
+B-27249,76252,11111,6,Furniture,Bookshelves,Cash on Delivery,12709
+B-27250,7063,1653,4,Clothing,Footwear,EMI,1766
+B-27250,6993,1421,1,Furniture,Sofas,Cash on Delivery,6993
+B-27250,122459,6986,5,Electronics,Smartphones,Net Banking,24492
+B-27251,6219,-427,1,Furniture,Bookshelves,Credit Card,6219
+B-27251,127073,20173,6,Furniture,Storage Cabinets,UPI,21179
+B-27251,179639,26186,7,Furniture,Storage Cabinets,Cash on Delivery,25663
+B-27251,19163,2710,6,Clothing,Jackets,Credit Card,3194
+B-27251,28844,1566,1,Furniture,Bookshelves,Cash on Delivery,28844
+B-27252,9470,1397,3,Clothing,Dresses,EMI,3157
+B-27252,288363,758,5,Electronics,Laptops,Credit Card,57673
+B-27252,146045,3437,6,Furniture,Bookshelves,Debit Card,24341
+B-27253,4612,310,7,Clothing,Jackets,UPI,659
+B-27253,19542,4912,3,Furniture,Office Chairs,Debit Card,6514
+B-27253,71992,4866,1,Electronics,Smart Watches,Cash on Delivery,71992
+B-27253,503211,90204,7,Electronics,Smartphones,EMI,71887
+B-27253,3785,832,3,Furniture,Sofas,EMI,1262
+B-27254,1771,258,1,Clothing,Jeans,EMI,1771
+B-27254,33058,7380,4,Furniture,Bookshelves,Cash on Delivery,8265
+B-27254,104039,-7078,4,Furniture,Bookshelves,UPI,26010
+B-27255,2369,190,1,Clothing,T-shirts,EMI,2369
+B-27255,7858,543,4,Clothing,Jackets,EMI,1965
+B-27256,142362,9465,8,Furniture,Sofas,Net Banking,17795
+B-27256,19617,2710,4,Furniture,Study Tables,Cash on Delivery,4904
+B-27257,4718,211,1,Clothing,Kurtas,Net Banking,4718
+B-27257,41711,1049,1,Electronics,Headphones,Net Banking,41711
+B-27257,231617,12753,4,Electronics,Headphones,Net Banking,57904
+B-27258,2528,-8,3,Furniture,Bookshelves,UPI,843
+B-27258,263532,61009,7,Electronics,Cameras,Debit Card,37647
+B-27258,3497,-182,2,Clothing,Footwear,Debit Card,1749
+B-27259,59997,8433,7,Furniture,Desk Lamps,UPI,8571
+B-27259,86876,624,5,Furniture,Storage Cabinets,UPI,17375
+B-27259,24660,-1697,2,Electronics,Cameras,Cash on Delivery,12330
+B-27260,12161,1374,3,Clothing,Kurtas,Cash on Delivery,4054
+B-27260,330633,20630,8,Electronics,Gaming Consoles,Debit Card,41329
+B-27261,2807,-180,1,Clothing,Dresses,EMI,2807
+B-27261,193397,2786,8,Furniture,Sofas,UPI,24175
+B-27262,20049,2091,5,Clothing,Footwear,Debit Card,4010
+B-27262,206619,28268,7,Electronics,Headphones,Credit Card,29517
+B-27262,25767,-1521,6,Clothing,Footwear,UPI,4295
+B-27262,16787,192,6,Clothing,Jackets,Credit Card,2798
+B-27263,99548,13949,7,Furniture,Desk Lamps,UPI,14221
+B-27263,187506,17629,8,Furniture,Study Tables,UPI,23438
+B-27263,125957,21943,7,Furniture,Storage Cabinets,Credit Card,17994
+B-27263,147469,17994,3,Electronics,Smartphones,UPI,49156
+B-27264,35186,-1912,1,Electronics,Laptops,Net Banking,35186
+B-27264,21778,4141,7,Clothing,Jeans,EMI,3111
+B-27264,119498,24113,5,Electronics,Gaming Consoles,EMI,23900
+B-27265,2339,199,4,Clothing,Dresses,Credit Card,585
+B-27265,380932,-28021,7,Electronics,Cameras,Net Banking,54419
+B-27266,7793,403,5,Clothing,Dresses,UPI,1559
+B-27266,18824,1968,8,Clothing,Footwear,Debit Card,2353
+B-27267,5130,950,1,Furniture,Office Chairs,Debit Card,5130
+B-27267,42465,3529,2,Electronics,Smartphones,EMI,21233
+B-27267,11549,1876,5,Clothing,Dresses,Debit Card,2310
+B-27268,10612,80,4,Clothing,T-shirts,Debit Card,2653
+B-27268,65338,11635,3,Furniture,Storage Cabinets,Net Banking,21779
+B-27268,109063,-4813,5,Furniture,Sofas,Credit Card,21813
+B-27269,5407,1244,1,Clothing,Dresses,Credit Card,5407
+B-27269,28915,6272,1,Electronics,Cameras,Credit Card,28915
+B-27269,24568,-838,6,Clothing,T-shirts,Cash on Delivery,4095
+B-27269,99180,11534,2,Electronics,Laptops,Credit Card,49590
+B-27270,5978,801,4,Furniture,Office Chairs,Debit Card,1495
+B-27271,13637,2871,4,Clothing,T-shirts,EMI,3409
+B-27272,5877,1540,1,Furniture,Bookshelves,Credit Card,5877
+B-27273,290117,47499,7,Electronics,Laptops,Credit Card,41445
+B-27273,876,229,3,Clothing,Jackets,Cash on Delivery,292
+B-27273,25076,-908,3,Furniture,Bookshelves,Net Banking,8359
+B-27274,13377,2647,5,Clothing,Footwear,Credit Card,2675
+B-27274,26799,-1102,1,Electronics,Smart Watches,Cash on Delivery,26799
+B-27274,13267,550,5,Clothing,Footwear,Cash on Delivery,2653
+B-27275,45579,2904,3,Electronics,Headphones,Credit Card,15193
+B-27275,26455,1228,3,Furniture,Storage Cabinets,Credit Card,8818
+B-27275,79684,10892,8,Furniture,Sofas,Net Banking,9961
+B-27275,14340,-311,6,Clothing,Jackets,Net Banking,2390
+B-27276,2122,-57,1,Electronics,Laptops,Net Banking,2122
+B-27276,219444,23821,8,Electronics,Smartphones,UPI,27431
+B-27276,196919,2349,3,Electronics,Laptops,UPI,65640
+B-27277,8014,2091,8,Clothing,T-shirts,Cash on Delivery,1002
+B-27277,20528,-318,7,Clothing,Dresses,UPI,2933
+B-27277,261430,-18212,5,Electronics,Laptops,EMI,52286
+B-27278,21710,1568,1,Furniture,Desk Lamps,EMI,21710
+B-27278,165162,36003,7,Furniture,Bookshelves,UPI,23595
+B-27278,6161,-431,5,Furniture,Desk Lamps,Net Banking,1232
+B-27279,18040,1622,4,Clothing,Kurtas,Credit Card,4510
+B-27279,13052,3186,3,Clothing,T-shirts,Cash on Delivery,4351
+B-27279,41574,1877,5,Electronics,Headphones,Net Banking,8315
+B-27280,11144,-567,4,Clothing,Jeans,Credit Card,2786
+B-27280,17599,4354,4,Clothing,T-shirts,Debit Card,4400
+B-27280,6191,488,5,Clothing,Footwear,UPI,1238
+B-27280,303465,-13718,8,Electronics,Laptops,EMI,37933
+B-27280,113228,12097,7,Furniture,Bookshelves,Debit Card,16175
+B-27281,73044,11044,7,Electronics,Smartphones,EMI,10435
+B-27281,21098,1046,1,Electronics,Smartphones,EMI,21098
+B-27281,21645,2724,8,Clothing,Jeans,Credit Card,2706
+B-27282,3994,718,7,Clothing,Footwear,Debit Card,571
+B-27282,8729,-336,7,Clothing,Kurtas,Credit Card,1247
+B-27282,64317,6183,4,Furniture,Sofas,Net Banking,16079
+B-27283,22290,4404,6,Electronics,Gaming Consoles,UPI,3715
+B-27284,400812,-30349,7,Electronics,Laptops,Cash on Delivery,57259
+B-27284,22124,242,1,Furniture,Sofas,Credit Card,22124
+B-27284,56838,9164,3,Furniture,Sofas,Credit Card,18946
+B-27284,179938,3373,6,Electronics,Laptops,Credit Card,29990
+B-27285,7044,1902,2,Clothing,Jackets,Credit Card,3522
+B-27285,208267,-4165,4,Electronics,Laptops,Debit Card,52067
+B-27285,208914,45551,8,Electronics,Laptops,Debit Card,26114
+B-27286,16073,2774,4,Furniture,Sofas,Debit Card,4018
+B-27286,37788,4977,8,Clothing,Footwear,Cash on Delivery,4724
+B-27286,61039,5363,3,Furniture,Desk Lamps,Credit Card,20346
+B-27286,45020,-2905,2,Furniture,Sofas,EMI,22510
+B-27286,108385,25481,8,Electronics,Headphones,EMI,13548
+B-27287,96793,20021,5,Furniture,Sofas,Credit Card,19359
+B-27287,149156,37852,4,Electronics,Smartphones,UPI,37289
+B-27287,159840,2617,7,Furniture,Bookshelves,Net Banking,22834
+B-27288,10184,922,7,Clothing,Jackets,Cash on Delivery,1455
+B-27288,3451,625,1,Clothing,Jackets,Credit Card,3451
+B-27289,30503,245,7,Clothing,Kurtas,Net Banking,4358
+B-27289,32592,-2338,8,Clothing,Kurtas,Credit Card,4074
+B-27289,3712,-195,5,Clothing,Dresses,UPI,742
+B-27289,52643,2191,6,Furniture,Office Chairs,Debit Card,8774
+B-27290,375416,-5104,7,Electronics,Smartphones,Net Banking,53631
+B-27290,7197,1662,5,Clothing,Footwear,Cash on Delivery,1439
+B-27291,312785,65193,7,Electronics,Cameras,UPI,44684
+B-27291,132723,9693,6,Furniture,Office Chairs,UPI,22121
+B-27291,24185,-1376,2,Furniture,Desk Lamps,UPI,12093
+B-27292,20694,5572,1,Electronics,Cameras,Credit Card,20694
+B-27292,95185,19521,2,Electronics,Headphones,EMI,47593
+B-27292,14742,3809,4,Clothing,Dresses,Net Banking,3686
+B-27293,335959,39135,8,Electronics,Smart Watches,Cash on Delivery,41995
+B-27293,196396,16299,4,Electronics,Laptops,Debit Card,49099
+B-27293,43933,10310,2,Furniture,Study Tables,Cash on Delivery,21967
+B-27293,35451,6238,5,Furniture,Storage Cabinets,EMI,7090
+B-27293,66268,7272,8,Electronics,Laptops,UPI,8284
+B-27294,198074,53116,3,Electronics,Laptops,Credit Card,66025
+B-27294,32267,619,8,Furniture,Storage Cabinets,Debit Card,4033
+B-27294,17375,3897,3,Furniture,Sofas,UPI,5792
+B-27295,22041,14,5,Clothing,Jackets,UPI,4408
+B-27295,37209,7860,3,Furniture,Desk Lamps,UPI,12403
+B-27295,393308,68118,7,Electronics,Laptops,Net Banking,56187
+B-27296,90515,-937,3,Furniture,Desk Lamps,UPI,30172
+B-27296,480183,-2334,7,Electronics,Headphones,Credit Card,68598
+B-27296,58573,-2087,6,Furniture,Storage Cabinets,EMI,9762
+B-27296,21242,5668,4,Clothing,T-shirts,Cash on Delivery,5311
+B-27297,223873,51641,5,Electronics,Headphones,Credit Card,44775
+B-27297,498057,5073,8,Electronics,Gaming Consoles,Net Banking,62257
+B-27297,360465,21374,6,Electronics,Cameras,Debit Card,60078
+B-27298,74307,17041,5,Furniture,Storage Cabinets,Debit Card,14861
+B-27298,60366,6116,8,Furniture,Office Chairs,UPI,7546
+B-27298,30774,4452,1,Electronics,Cameras,UPI,30774
+B-27298,8434,-646,2,Clothing,Kurtas,Net Banking,4217
+B-27299,179960,16756,5,Electronics,Gaming Consoles,EMI,35992
+B-27299,195837,24966,8,Furniture,Office Chairs,Cash on Delivery,24480
+B-27299,60703,3401,8,Furniture,Bookshelves,UPI,7588
+B-27300,227565,24764,3,Electronics,Cameras,EMI,75855
+B-27300,98373,6978,5,Electronics,Headphones,Credit Card,19675
+B-27300,62916,-4001,3,Furniture,Sofas,EMI,20972
+B-27300,27611,2061,4,Furniture,Desk Lamps,Net Banking,6903
+B-27301,11445,1765,1,Furniture,Sofas,Credit Card,11445
+B-27301,21463,381,6,Clothing,Kurtas,Cash on Delivery,3577
+B-27302,4823,799,3,Clothing,T-shirts,Cash on Delivery,1608
+B-27302,240939,-14422,5,Electronics,Gaming Consoles,EMI,48188
+B-27302,15244,3308,6,Clothing,T-shirts,UPI,2541
+B-27302,23965,4651,7,Electronics,Cameras,Credit Card,3424
+B-27302,34420,3870,4,Furniture,Office Chairs,Credit Card,8605
+B-27303,192777,15806,8,Furniture,Bookshelves,Cash on Delivery,24097
+B-27303,14954,1098,3,Furniture,Sofas,Cash on Delivery,4985
+B-27303,49281,5774,6,Furniture,Office Chairs,EMI,8214
+B-27303,70460,426,1,Electronics,Headphones,UPI,70460
+B-27304,4194,-255,1,Clothing,Dresses,Debit Card,4194
+B-27304,33162,6548,6,Furniture,Desk Lamps,Net Banking,5527
+B-27304,5052,819,7,Clothing,Jeans,Net Banking,722
+B-27305,5706,806,4,Electronics,Gaming Consoles,Net Banking,1427
+B-27305,231007,9656,4,Electronics,Cameras,Cash on Delivery,57752
+B-27305,29316,2106,3,Furniture,Sofas,Credit Card,9772
+B-27306,130830,7689,2,Electronics,Laptops,UPI,65415
+B-27306,3830,2,1,Clothing,Jackets,UPI,3830
+B-27306,83390,17198,3,Furniture,Desk Lamps,Cash on Delivery,27797
+B-27306,210864,42654,8,Electronics,Gaming Consoles,Net Banking,26358
+B-27307,10862,661,5,Clothing,Footwear,Net Banking,2172
+B-27307,64395,1958,7,Electronics,Cameras,Credit Card,9199
+B-27308,13929,2218,3,Clothing,T-shirts,UPI,4643
+B-27308,114218,14524,5,Electronics,Smart Watches,EMI,22844
+B-27308,58905,-2184,4,Furniture,Study Tables,Net Banking,14726
+B-27309,15696,1942,3,Furniture,Storage Cabinets,Debit Card,5232
+B-27309,48008,1196,1,Electronics,Smart Watches,Cash on Delivery,48008
+B-27309,6647,1082,2,Furniture,Bookshelves,Credit Card,3324
+B-27309,9503,-387,6,Clothing,Jackets,Credit Card,1584
+B-27310,10181,1456,2,Clothing,Footwear,Cash on Delivery,5091
+B-27310,23810,5238,3,Furniture,Study Tables,Net Banking,7937
+B-27310,57774,9910,3,Furniture,Sofas,Debit Card,19258
+B-27311,205325,30385,4,Electronics,Laptops,EMI,51331
+B-27312,203256,39344,5,Electronics,Headphones,Cash on Delivery,40651
+B-27313,40426,-2915,8,Furniture,Bookshelves,EMI,5053
+B-27313,15502,2550,7,Clothing,Footwear,Debit Card,2215
+B-27313,13545,-639,5,Clothing,Kurtas,Debit Card,2709
+B-27314,15925,-417,8,Clothing,Kurtas,UPI,1991
+B-27314,115039,7802,4,Electronics,Gaming Consoles,UPI,28760
+B-27315,56535,-3924,1,Electronics,Headphones,UPI,56535
+B-27315,28035,6230,7,Clothing,Kurtas,UPI,4005
+B-27315,27286,1426,1,Furniture,Sofas,EMI,27286
+B-27315,25545,2905,1,Furniture,Desk Lamps,Net Banking,25545
+B-27316,149277,15462,5,Electronics,Smart Watches,Credit Card,29855
+B-27316,15564,3417,5,Clothing,Kurtas,Debit Card,3113
+B-27316,102044,3847,2,Electronics,Smart Watches,Net Banking,51022
+B-27316,298523,65019,5,Electronics,Smartphones,Debit Card,59705
+B-27317,1275,143,3,Clothing,Kurtas,Debit Card,425
+B-27317,427172,103575,7,Electronics,Smart Watches,Credit Card,61025
+B-27317,16085,3397,4,Clothing,Kurtas,Cash on Delivery,4021
+B-27317,187626,1786,8,Furniture,Storage Cabinets,Credit Card,23453
+B-27318,12894,-685,6,Electronics,Smart Watches,Net Banking,2149
+B-27318,38492,9666,3,Furniture,Bookshelves,Cash on Delivery,12831
+B-27319,121283,25746,5,Electronics,Headphones,UPI,24257
+B-27319,81491,-5743,6,Furniture,Bookshelves,Net Banking,13582
+B-27320,140991,14215,5,Furniture,Sofas,Cash on Delivery,28198
+B-27320,117176,15247,7,Furniture,Desk Lamps,Debit Card,16739
+B-27320,12753,997,7,Electronics,Cameras,UPI,1822
+B-27321,3230,-159,1,Furniture,Sofas,Debit Card,3230
+B-27321,17263,3943,4,Electronics,Gaming Consoles,Credit Card,4316
+B-27321,108133,21765,4,Furniture,Sofas,Cash on Delivery,27033
+B-27321,3639,24,1,Clothing,Footwear,Net Banking,3639
+B-27322,18756,2177,1,Electronics,Headphones,EMI,18756
+B-27322,1837,-57,7,Clothing,Footwear,EMI,262
+B-27322,19397,3700,8,Clothing,Footwear,UPI,2425
+B-27323,63299,5435,6,Furniture,Office Chairs,Credit Card,10550
+B-27324,11464,-643,1,Furniture,Bookshelves,Net Banking,11464
+B-27324,14271,663,7,Clothing,T-shirts,Credit Card,2039
+B-27324,30035,3112,6,Furniture,Bookshelves,EMI,5006
+B-27325,19208,2436,1,Furniture,Office Chairs,Cash on Delivery,19208
+B-27325,234738,10795,8,Furniture,Office Chairs,Cash on Delivery,29342
+B-27325,284187,42201,6,Electronics,Headphones,Cash on Delivery,47365
+B-27325,58970,-4502,2,Furniture,Desk Lamps,Cash on Delivery,29485
+B-27325,7566,1287,5,Clothing,Footwear,UPI,1513
+B-27326,15395,51,4,Clothing,Dresses,Cash on Delivery,3849
+B-27326,302755,80602,7,Electronics,Laptops,UPI,43251
+B-27326,27657,854,8,Furniture,Sofas,Credit Card,3457
+B-27326,161699,38296,3,Electronics,Cameras,Credit Card,53900
+B-27327,7500,1269,6,Furniture,Sofas,UPI,1250
+B-27327,9644,2576,1,Furniture,Office Chairs,Cash on Delivery,9644
+B-27327,197212,-6692,8,Electronics,Smartphones,Net Banking,24652
+B-27327,11840,632,3,Clothing,Jackets,Credit Card,3947
+B-27327,61620,3523,7,Furniture,Office Chairs,UPI,8803
+B-27328,10420,338,3,Clothing,T-shirts,Debit Card,3473
+B-27329,35073,24,5,Electronics,Laptops,Credit Card,7015
+B-27329,104069,23007,5,Furniture,Sofas,EMI,20814
+B-27329,9166,1090,5,Clothing,Kurtas,Debit Card,1833
+B-27330,69904,-1948,8,Electronics,Smart Watches,Credit Card,8738
+B-27330,79399,9372,2,Electronics,Cameras,Net Banking,39700
+B-27330,205474,21351,6,Electronics,Headphones,Debit Card,34246
+B-27330,12880,-867,4,Clothing,T-shirts,Credit Card,3220
+B-27331,36709,-1010,8,Furniture,Bookshelves,UPI,4589
+B-27331,48873,-220,7,Furniture,Desk Lamps,Cash on Delivery,6982
+B-27331,163604,13276,5,Electronics,Smartphones,Net Banking,32721
+B-27332,32612,4449,3,Furniture,Study Tables,Cash on Delivery,10871
+B-27332,2315,-13,5,Clothing,Dresses,Debit Card,463
+B-27332,7953,869,2,Furniture,Desk Lamps,EMI,3977
+B-27332,25095,4135,1,Furniture,Office Chairs,EMI,25095
+B-27333,26064,-893,6,Clothing,Jeans,UPI,4344
+B-27333,124795,30028,6,Electronics,Cameras,Debit Card,20799
+B-27333,80662,7562,3,Electronics,Gaming Consoles,Cash on Delivery,26887
+B-27334,33913,-707,2,Furniture,Study Tables,UPI,16957
+B-27334,277771,-17608,5,Electronics,Headphones,Cash on Delivery,55554
+B-27334,301285,30995,5,Electronics,Gaming Consoles,Credit Card,60257
+B-27335,63060,-636,2,Electronics,Laptops,Net Banking,31530
+B-27335,18642,1920,6,Clothing,Footwear,Debit Card,3107
+B-27335,122576,-2127,7,Furniture,Desk Lamps,Credit Card,17511
+B-27336,92832,3689,3,Electronics,Laptops,Credit Card,30944
+B-27336,118993,1022,6,Electronics,Gaming Consoles,Credit Card,19832
+B-27336,205800,28807,5,Electronics,Gaming Consoles,Debit Card,41160
+B-27336,182991,16796,7,Electronics,Laptops,EMI,26142
+B-27337,1842,275,1,Clothing,Dresses,Debit Card,1842
+B-27337,179813,41640,4,Electronics,Gaming Consoles,EMI,44953
+B-27337,14799,3904,3,Furniture,Sofas,Net Banking,4933
+B-27338,25545,3882,1,Furniture,Office Chairs,EMI,25545
+B-27338,99971,21163,4,Furniture,Study Tables,Net Banking,24993
+B-27339,105542,-1303,2,Electronics,Smartphones,Debit Card,52771
+B-27339,5452,354,1,Clothing,T-shirts,Debit Card,5452
+B-27339,8614,567,2,Clothing,Footwear,EMI,4307
+B-27340,4272,295,6,Furniture,Bookshelves,Net Banking,712
+B-27340,9715,-223,5,Furniture,Study Tables,Credit Card,1943
+B-27340,83217,-20,5,Furniture,Bookshelves,Debit Card,16643
+B-27340,15632,952,4,Electronics,Gaming Consoles,UPI,3908
+B-27340,99018,7592,5,Furniture,Study Tables,Credit Card,19804
+B-27341,101885,27359,5,Furniture,Study Tables,Cash on Delivery,20377
+B-27341,5608,419,4,Furniture,Sofas,Net Banking,1402
+B-27341,8603,2259,4,Clothing,Dresses,Net Banking,2151
+B-27342,140153,145,5,Furniture,Office Chairs,UPI,28031
+B-27342,9280,281,6,Furniture,Storage Cabinets,EMI,1547
+B-27342,5854,-228,3,Electronics,Laptops,Net Banking,1951
+B-27343,227860,-10092,5,Electronics,Laptops,Credit Card,45572
+B-27343,67365,8469,6,Furniture,Study Tables,Debit Card,11228
+B-27343,133725,4760,5,Electronics,Gaming Consoles,Net Banking,26745
+B-27344,3455,717,2,Clothing,Dresses,Credit Card,1728
+B-27344,13942,1328,1,Furniture,Office Chairs,EMI,13942
+B-27345,265063,9136,4,Electronics,Headphones,UPI,66266
+B-27345,22580,5501,1,Electronics,Cameras,Net Banking,22580
+B-27345,56869,-1601,1,Electronics,Smartphones,Net Banking,56869
+B-27346,1801,311,1,Clothing,T-shirts,Debit Card,1801
+B-27346,35218,3703,1,Electronics,Smart Watches,Debit Card,35218
+B-27346,267504,23875,5,Electronics,Smartphones,Net Banking,53501
+B-27347,45447,11423,1,Electronics,Gaming Consoles,Credit Card,45447
+B-27347,46106,2452,2,Electronics,Gaming Consoles,Cash on Delivery,23053
+B-27347,171423,-9877,8,Furniture,Study Tables,UPI,21428
+B-27348,46878,-1594,2,Furniture,Sofas,Debit Card,23439
+B-27348,227957,-11211,7,Electronics,Headphones,Net Banking,32565
+B-27348,111312,17240,3,Electronics,Gaming Consoles,Cash on Delivery,37104
+B-27348,175280,46910,7,Electronics,Smartphones,Cash on Delivery,25040
+B-27349,42189,938,2,Electronics,Laptops,Credit Card,21095
+B-27349,82114,10425,4,Furniture,Study Tables,Debit Card,20529
+B-27349,494020,31669,8,Electronics,Headphones,Debit Card,61753
+B-27350,37343,-2029,4,Electronics,Smartphones,UPI,9336
+B-27350,155273,26156,8,Furniture,Bookshelves,EMI,19409
+B-27350,47311,11053,6,Furniture,Storage Cabinets,Credit Card,7885
+B-27351,55500,-4167,7,Furniture,Study Tables,Net Banking,7929
+B-27351,89223,20383,4,Furniture,Bookshelves,EMI,22306
+B-27351,136118,34391,6,Furniture,Office Chairs,Credit Card,22686
+B-27351,293654,21253,6,Electronics,Headphones,Debit Card,48942
+B-27352,22867,4364,1,Furniture,Sofas,UPI,22867
+B-27352,33264,8426,1,Electronics,Headphones,Debit Card,33264
+B-27352,20965,5024,3,Furniture,Desk Lamps,Net Banking,6988
+B-27353,107861,22731,3,Electronics,Headphones,Net Banking,35954
+B-27354,27805,1508,2,Electronics,Smart Watches,UPI,13903
+B-27354,53771,10287,1,Electronics,Smart Watches,Debit Card,53771
+B-27354,66743,7640,3,Furniture,Storage Cabinets,EMI,22248
+B-27355,4630,729,1,Clothing,T-shirts,EMI,4630
+B-27355,2440,363,4,Clothing,T-shirts,Cash on Delivery,610
+B-27355,35758,8282,8,Clothing,Footwear,Credit Card,4470
+B-27356,8329,2208,2,Clothing,Dresses,Cash on Delivery,4165
+B-27356,116160,4556,5,Furniture,Bookshelves,UPI,23232
+B-27356,557,98,1,Clothing,Footwear,Credit Card,557
+B-27356,44876,1004,2,Furniture,Office Chairs,UPI,22438
+B-27356,33605,3388,7,Clothing,Kurtas,Credit Card,4801
+B-27357,258130,-20099,8,Electronics,Gaming Consoles,UPI,32266
+B-27357,24688,4987,6,Electronics,Smart Watches,Credit Card,4115
+B-27357,106909,3232,8,Furniture,Bookshelves,Cash on Delivery,13364
+B-27358,22771,709,7,Electronics,Smart Watches,Net Banking,3253
+B-27358,34262,8245,2,Electronics,Headphones,Debit Card,17131
+B-27358,114490,14844,4,Furniture,Sofas,Net Banking,28623
+B-27359,183650,43557,8,Furniture,Desk Lamps,Net Banking,22956
+B-27359,31563,5484,8,Electronics,Gaming Consoles,UPI,3945
+B-27359,65191,2400,8,Electronics,Cameras,Credit Card,8149
+B-27360,70083,12485,1,Electronics,Gaming Consoles,EMI,70083
+B-27360,18712,883,1,Furniture,Desk Lamps,Debit Card,18712
+B-27360,9672,491,7,Clothing,Jeans,Credit Card,1382
+B-27360,64510,-4057,1,Electronics,Headphones,Credit Card,64510
+B-27361,11591,2176,1,Electronics,Smartphones,Credit Card,11591
+B-27361,299697,-6795,5,Electronics,Laptops,UPI,59939
+B-27361,11525,2883,6,Clothing,Jackets,Cash on Delivery,1921
+B-27362,123139,7051,6,Furniture,Study Tables,Debit Card,20523
+B-27362,152518,31487,8,Furniture,Sofas,Credit Card,19065
+B-27362,124060,10794,7,Furniture,Bookshelves,Cash on Delivery,17723
+B-27362,156291,-5029,6,Electronics,Gaming Consoles,Credit Card,26049
+B-27363,11853,2091,4,Clothing,Kurtas,Cash on Delivery,2963
+B-27363,2478,82,1,Clothing,T-shirts,EMI,2478
+B-27363,4251,929,4,Furniture,Office Chairs,Credit Card,1063
+B-27363,5510,245,4,Furniture,Sofas,Cash on Delivery,1378
+B-27364,74250,-4343,5,Electronics,Headphones,Cash on Delivery,14850
+B-27364,116467,2985,5,Furniture,Study Tables,Credit Card,23293
+B-27364,69210,16888,2,Electronics,Gaming Consoles,Net Banking,34605
+B-27364,118113,7080,7,Furniture,Sofas,EMI,16873
+B-27365,197809,31736,3,Electronics,Cameras,Credit Card,65936
+B-27365,6291,-134,8,Clothing,Jeans,Credit Card,786
+B-27365,19612,1078,5,Furniture,Study Tables,UPI,3922
+B-27365,220448,4841,4,Electronics,Smart Watches,Debit Card,55112
+B-27366,32729,6363,8,Clothing,Dresses,Credit Card,4091
+B-27366,197631,-6552,4,Electronics,Headphones,Credit Card,49408
+B-27366,240981,1001,6,Electronics,Headphones,Credit Card,40164
+B-27367,310169,54782,8,Electronics,Smartphones,UPI,38771
+B-27367,10600,2221,1,Furniture,Storage Cabinets,Cash on Delivery,10600
+B-27367,23933,4549,2,Electronics,Headphones,Cash on Delivery,11967
+B-27367,11645,3088,5,Clothing,Kurtas,UPI,2329
+B-27367,99345,4222,5,Furniture,Desk Lamps,Cash on Delivery,19869
+B-27368,13545,1556,7,Clothing,Jackets,Credit Card,1935
+B-27368,37109,3547,2,Furniture,Office Chairs,UPI,18555
+B-27368,12319,-188,5,Clothing,Dresses,Cash on Delivery,2464
+B-27369,13546,-495,7,Clothing,Footwear,Net Banking,1935
+B-27369,3401,304,2,Clothing,Kurtas,EMI,1701
+B-27369,182333,19620,8,Furniture,Study Tables,Credit Card,22792
+B-27370,60827,1332,3,Furniture,Bookshelves,UPI,20276
+B-27370,8748,-576,8,Furniture,Desk Lamps,Net Banking,1094
+B-27370,1979,-104,1,Furniture,Study Tables,Cash on Delivery,1979
+B-27371,147559,28562,8,Electronics,Laptops,Cash on Delivery,18445
+B-27371,41866,7233,4,Furniture,Storage Cabinets,UPI,10467
+B-27371,372079,25497,7,Electronics,Smart Watches,Debit Card,53154
+B-27371,75588,-5302,5,Furniture,Storage Cabinets,EMI,15118
+B-27371,25752,-88,7,Clothing,Jeans,Cash on Delivery,3679
+B-27372,15041,-272,8,Furniture,Study Tables,Cash on Delivery,1880
+B-27372,9639,1269,7,Clothing,Dresses,Cash on Delivery,1377
+B-27372,176634,25279,3,Electronics,Smart Watches,Cash on Delivery,58878
+B-27373,385301,95806,8,Electronics,Smartphones,Debit Card,48163
+B-27373,4594,838,4,Clothing,Footwear,Cash on Delivery,1149
+B-27373,121032,-4917,5,Electronics,Smartphones,EMI,24206
+B-27374,92890,9723,5,Furniture,Storage Cabinets,Credit Card,18578
+B-27374,7335,-121,5,Clothing,Footwear,Credit Card,1467
+B-27374,4475,425,1,Clothing,Footwear,EMI,4475
+B-27375,78720,-2899,3,Furniture,Storage Cabinets,Debit Card,26240
+B-27375,207189,41853,4,Electronics,Laptops,UPI,51797
+B-27375,47723,4006,4,Electronics,Smart Watches,UPI,11931
+B-27375,115124,21160,7,Furniture,Storage Cabinets,EMI,16446
+B-27376,196460,18027,7,Electronics,Cameras,UPI,28066
+B-27377,333628,65004,7,Electronics,Gaming Consoles,Net Banking,47661
+B-27378,4681,423,1,Clothing,Dresses,EMI,4681
+B-27378,212841,-7403,4,Electronics,Smart Watches,Cash on Delivery,53210
+B-27379,26104,899,8,Clothing,Kurtas,Net Banking,3263
+B-27379,41530,-1968,2,Furniture,Bookshelves,UPI,20765
+B-27379,62088,13062,3,Electronics,Headphones,UPI,20696
+B-27379,295983,28007,5,Electronics,Headphones,Cash on Delivery,59197
+B-27379,8910,14,5,Clothing,Dresses,Cash on Delivery,1782
+B-27380,47346,1977,1,Electronics,Cameras,Credit Card,47346
+B-27380,7663,1590,6,Clothing,Dresses,EMI,1277
+B-27380,5306,916,7,Clothing,Footwear,UPI,758
+B-27380,97034,457,6,Furniture,Storage Cabinets,Debit Card,16172
+B-27381,205405,18853,4,Electronics,Gaming Consoles,EMI,51351
+B-27381,1228,141,4,Clothing,Dresses,EMI,307
+B-27381,148219,13592,7,Furniture,Desk Lamps,Cash on Delivery,21174
+B-27381,462378,-23009,8,Electronics,Laptops,Debit Card,57797
+B-27382,285376,30170,6,Electronics,Smart Watches,Net Banking,47563
+B-27383,280823,29554,7,Electronics,Cameras,EMI,40118
+B-27383,20987,3185,1,Furniture,Storage Cabinets,EMI,20987
+B-27383,281701,-15203,5,Electronics,Gaming Consoles,Net Banking,56340
+B-27383,225646,49431,4,Electronics,Cameras,Credit Card,56412
+B-27384,2896,406,2,Clothing,Kurtas,Debit Card,1448
+B-27384,83835,-4020,3,Electronics,Smart Watches,Debit Card,27945
+B-27384,22812,4525,4,Electronics,Laptops,Net Banking,5703
+B-27385,158906,-12607,8,Electronics,Laptops,Net Banking,19863
+B-27385,283503,8424,6,Electronics,Laptops,Credit Card,47251
+B-27385,161520,-5318,7,Furniture,Storage Cabinets,Credit Card,23074
+B-27385,184411,22540,4,Electronics,Cameras,EMI,46103
+B-27386,159268,10656,3,Electronics,Cameras,Debit Card,53089
+B-27386,5085,52,1,Clothing,Footwear,UPI,5085
+B-27386,17128,3698,2,Furniture,Office Chairs,UPI,8564
+B-27386,139337,32712,4,Electronics,Cameras,Credit Card,34834
+B-27386,14395,-1009,1,Electronics,Smartphones,Debit Card,14395
+B-27387,95642,21347,6,Furniture,Office Chairs,Credit Card,15940
+B-27387,155737,13949,6,Furniture,Office Chairs,EMI,25956
+B-27387,5427,246,6,Clothing,T-shirts,EMI,905
+B-27387,3912,-136,1,Furniture,Bookshelves,UPI,3912
+B-27388,113022,10189,2,Electronics,Cameras,EMI,56511
+B-27388,102250,17024,5,Electronics,Cameras,Credit Card,20450
+B-27388,98721,-7126,4,Furniture,Office Chairs,Credit Card,24680
+B-27388,233559,24829,6,Electronics,Gaming Consoles,Net Banking,38927
+B-27389,56417,14041,3,Furniture,Storage Cabinets,UPI,18806
+B-27389,195182,51129,8,Furniture,Storage Cabinets,Net Banking,24398
+B-27389,20851,1392,7,Clothing,T-shirts,Net Banking,2979
+B-27389,79524,-276,5,Furniture,Study Tables,Credit Card,15905
+B-27390,5733,620,4,Clothing,Jeans,EMI,1433
+B-27390,30408,5592,8,Clothing,Dresses,Cash on Delivery,3801
+B-27390,118008,28337,6,Furniture,Office Chairs,Net Banking,19668
+B-27390,41310,-2508,2,Furniture,Storage Cabinets,EMI,20655
+B-27391,57536,5529,3,Furniture,Bookshelves,EMI,19179
+B-27391,146373,7100,6,Furniture,Office Chairs,Credit Card,24396
+B-27391,9923,2565,7,Clothing,Kurtas,EMI,1418
+B-27392,55673,14358,6,Furniture,Office Chairs,Cash on Delivery,9279
+B-27392,205882,-15735,7,Electronics,Laptops,Debit Card,29412
+B-27392,527390,98853,8,Electronics,Cameras,Net Banking,65924
+B-27392,429982,16636,7,Electronics,Cameras,UPI,61426
+B-27393,147147,26951,6,Furniture,Storage Cabinets,EMI,24525
+B-27393,104977,-2840,5,Electronics,Headphones,EMI,20995
+B-27393,484169,54957,7,Electronics,Gaming Consoles,Debit Card,69167
+B-27393,20602,1299,6,Electronics,Laptops,Cash on Delivery,3434
+B-27394,65181,199,4,Electronics,Laptops,UPI,16295
+B-27394,3007,-182,8,Clothing,Jackets,Cash on Delivery,376
+B-27394,172003,15131,3,Electronics,Gaming Consoles,UPI,57334
+B-27395,193587,46369,7,Electronics,Cameras,Credit Card,27655
+B-27395,7906,1733,8,Furniture,Storage Cabinets,Debit Card,988
+B-27395,112294,17124,7,Furniture,Desk Lamps,EMI,16042
+B-27395,11777,-402,3,Furniture,Office Chairs,Credit Card,3926
+B-27396,210165,15339,3,Electronics,Smartphones,Net Banking,70055
+B-27397,4922,546,1,Furniture,Desk Lamps,EMI,4922
+B-27397,50426,-2626,4,Electronics,Gaming Consoles,Cash on Delivery,12607
+B-27397,10654,2571,7,Clothing,Kurtas,EMI,1522
+B-27398,82554,-4883,4,Furniture,Desk Lamps,Debit Card,20639
+B-27399,45144,4797,7,Furniture,Office Chairs,Net Banking,6449
+B-27399,176788,-10045,7,Furniture,Storage Cabinets,Net Banking,25255
+B-27400,27228,-517,7,Clothing,Footwear,Net Banking,3890
+B-27400,1280,71,2,Clothing,Dresses,Credit Card,640
+B-27401,310218,82486,6,Electronics,Cameras,Cash on Delivery,51703
+B-27401,346441,84830,6,Electronics,Smart Watches,Net Banking,57740
+B-27402,64753,2797,5,Furniture,Bookshelves,Net Banking,12951
+B-27402,295696,-8240,6,Electronics,Smartphones,Debit Card,49283
+B-27402,161474,18237,6,Furniture,Sofas,EMI,26912
+B-27403,27105,-1614,1,Furniture,Bookshelves,UPI,27105
+B-27403,162443,33690,3,Electronics,Smartphones,EMI,54148
+B-27403,30832,-1533,8,Clothing,Jeans,Credit Card,3854
+B-27404,47690,-1582,1,Electronics,Smartphones,UPI,47690
+B-27404,17465,4201,4,Furniture,Bookshelves,Net Banking,4366
+B-27405,55036,2569,3,Furniture,Bookshelves,Cash on Delivery,18345
+B-27405,506494,82753,7,Electronics,Gaming Consoles,Debit Card,72356
+B-27405,2664,-189,4,Clothing,Jeans,Credit Card,666
+B-27406,44582,9762,1,Electronics,Laptops,Debit Card,44582
+B-27406,43549,9467,5,Furniture,Sofas,Cash on Delivery,8710
+B-27406,399535,63416,6,Electronics,Smart Watches,Cash on Delivery,66589
+B-27407,206576,-8861,4,Electronics,Gaming Consoles,Cash on Delivery,51644
+B-27407,11979,2136,7,Electronics,Laptops,UPI,1711
+B-27407,18444,4136,4,Clothing,T-shirts,Net Banking,4611
+B-27408,10200,2117,2,Electronics,Laptops,UPI,5100
+B-27408,160767,38005,6,Furniture,Bookshelves,Debit Card,26795
+B-27408,35454,6689,7,Clothing,Jeans,Net Banking,5065
+B-27409,118430,24856,5,Electronics,Cameras,EMI,23686
+B-27409,345400,19201,5,Electronics,Smartphones,Net Banking,69080
+B-27409,8760,2131,3,Electronics,Smartphones,Credit Card,2920
+B-27409,14732,2643,5,Clothing,Dresses,Net Banking,2946
+B-27410,74896,9086,1,Electronics,Headphones,Cash on Delivery,74896
+B-27410,514724,119996,8,Electronics,Smart Watches,EMI,64341
+B-27410,221546,59081,4,Electronics,Gaming Consoles,Net Banking,55387
+B-27411,323630,45143,8,Electronics,Cameras,Cash on Delivery,40454
+B-27411,24643,-1130,7,Clothing,T-shirts,Cash on Delivery,3520
+B-27411,2252,334,8,Clothing,T-shirts,UPI,282
+B-27412,10875,2030,3,Clothing,Dresses,Debit Card,3625
+B-27412,54513,245,7,Furniture,Office Chairs,EMI,7788
+B-27412,2171,314,1,Clothing,Kurtas,Credit Card,2171
+B-27412,278,8,1,Clothing,Jackets,Debit Card,278
+B-27413,122475,25976,6,Electronics,Headphones,Credit Card,20413
+B-27413,165774,-1845,3,Electronics,Gaming Consoles,EMI,55258
+B-27414,15642,3667,4,Clothing,Dresses,Debit Card,3911
+B-27414,6711,-387,1,Furniture,Storage Cabinets,EMI,6711
+B-27415,11812,-345,4,Clothing,Jeans,Net Banking,2953
+B-27415,40867,6350,2,Furniture,Study Tables,UPI,20434
+B-27416,146398,12,6,Electronics,Headphones,Debit Card,24400
+B-27417,60064,-2807,2,Electronics,Smart Watches,UPI,30032
+B-27417,245424,-8831,4,Electronics,Cameras,UPI,61356
+B-27417,65932,6442,1,Electronics,Smartphones,EMI,65932
+B-27418,28773,4120,2,Furniture,Office Chairs,UPI,14387
+B-27418,530697,-32559,8,Electronics,Cameras,Cash on Delivery,66337
+B-27419,22146,4043,5,Clothing,T-shirts,Net Banking,4429
+B-27419,32444,4320,2,Furniture,Sofas,UPI,16222
+B-27419,117623,2002,6,Furniture,Desk Lamps,Debit Card,19604
+B-27419,109327,19668,2,Electronics,Cameras,UPI,54664
+B-27420,54744,6846,3,Furniture,Desk Lamps,Debit Card,18248
+B-27420,123823,24917,7,Furniture,Storage Cabinets,Credit Card,17689
+B-27420,18121,-45,1,Electronics,Smart Watches,Cash on Delivery,18121
+B-27420,3397,97,3,Electronics,Smartphones,Credit Card,1132
+B-27421,10959,2649,5,Furniture,Study Tables,Cash on Delivery,2192
+B-27421,82132,12158,2,Electronics,Gaming Consoles,EMI,41066
+B-27421,8121,1975,5,Furniture,Bookshelves,UPI,1624
+B-27422,292018,61954,8,Electronics,Headphones,Cash on Delivery,36502
+B-27422,84568,7481,7,Furniture,Sofas,Cash on Delivery,12081
+B-27422,19913,-1145,4,Clothing,Footwear,EMI,4978
+B-27423,166175,32893,8,Furniture,Storage Cabinets,Cash on Delivery,20772
+B-27423,25880,3261,6,Clothing,Dresses,Cash on Delivery,4313
+B-27423,12032,2877,6,Clothing,Jeans,Cash on Delivery,2005
+B-27424,85589,17352,5,Furniture,Desk Lamps,UPI,17118
+B-27424,298380,6252,6,Electronics,Laptops,UPI,49730
+B-27425,36112,586,7,Clothing,Footwear,Cash on Delivery,5159
+B-27425,30993,960,1,Electronics,Cameras,Net Banking,30993
+B-27425,4671,109,1,Clothing,Dresses,Credit Card,4671
+B-27425,77710,15407,7,Furniture,Office Chairs,Net Banking,11101
+B-27426,21457,1933,2,Furniture,Desk Lamps,UPI,10729
+B-27426,26878,-1092,1,Furniture,Bookshelves,Net Banking,26878
+B-27426,261421,3289,8,Electronics,Gaming Consoles,Debit Card,32678
+B-27427,33327,4606,6,Furniture,Sofas,Credit Card,5555
+B-27427,22499,4280,6,Clothing,Dresses,EMI,3750
+B-27428,13952,382,1,Furniture,Study Tables,UPI,13952
+B-27428,2186,144,2,Clothing,Jeans,Net Banking,1093
+B-27428,172326,42243,4,Electronics,Cameras,Net Banking,43082
+B-27429,8429,1419,1,Electronics,Gaming Consoles,Debit Card,8429
+B-27430,43602,4153,4,Furniture,Office Chairs,Net Banking,10901
+B-27430,144425,12593,5,Electronics,Cameras,UPI,28885
+B-27431,262082,4541,7,Electronics,Smartphones,Credit Card,37440
+B-27431,183969,17005,5,Electronics,Laptops,Credit Card,36794
+B-27431,26940,1944,7,Clothing,Jackets,Net Banking,3849
+B-27431,36785,-1730,2,Electronics,Gaming Consoles,Credit Card,18393
+B-27432,474754,72697,7,Electronics,Gaming Consoles,Net Banking,67822
+B-27433,82466,-3627,7,Furniture,Bookshelves,EMI,11781
+B-27433,65931,16806,2,Electronics,Headphones,Cash on Delivery,32966
+B-27434,36086,-2558,8,Clothing,Jeans,EMI,4511
+B-27434,6171,1478,2,Clothing,Footwear,Net Banking,3086
+B-27434,188004,-6573,8,Furniture,Office Chairs,EMI,23501
+B-27434,52240,9876,2,Furniture,Office Chairs,Credit Card,26120
+B-27435,28307,1980,2,Furniture,Sofas,UPI,14154
+B-27435,7312,-207,1,Furniture,Bookshelves,Credit Card,7312
+B-27435,18796,1607,6,Furniture,Storage Cabinets,Cash on Delivery,3133
+B-27436,160651,34027,6,Furniture,Desk Lamps,Cash on Delivery,26775
+B-27436,245207,27312,7,Electronics,Cameras,Debit Card,35030
+B-27437,143577,30992,4,Electronics,Laptops,Credit Card,35894
+B-27437,92184,7310,7,Furniture,Desk Lamps,UPI,13169
+B-27438,30872,2142,1,Electronics,Smart Watches,Credit Card,30872
+B-27438,239460,47554,4,Electronics,Headphones,Credit Card,59865
+B-27438,52811,8676,5,Furniture,Sofas,UPI,10562
+B-27439,26596,3255,1,Furniture,Storage Cabinets,Cash on Delivery,26596
+B-27439,115147,4856,4,Furniture,Storage Cabinets,Credit Card,28787
+B-27440,16699,376,6,Furniture,Office Chairs,UPI,2783
+B-27440,14742,3168,2,Furniture,Sofas,EMI,7371
+B-27440,20772,5077,8,Clothing,Dresses,EMI,2597
+B-27441,7504,-113,2,Clothing,Dresses,UPI,3752
+B-27441,125793,19205,8,Electronics,Laptops,Debit Card,15724
+B-27441,1957,154,2,Clothing,Dresses,EMI,979
+B-27441,244334,-756,5,Electronics,Laptops,Net Banking,48867
+B-27441,37393,3943,5,Electronics,Laptops,UPI,7479
+B-27442,40090,5807,5,Furniture,Sofas,EMI,8018
+B-27442,3458,-123,1,Clothing,Jackets,Debit Card,3458
+B-27443,15455,-534,4,Clothing,T-shirts,Debit Card,3864
+B-27443,39593,2880,4,Furniture,Bookshelves,Cash on Delivery,9898
+B-27443,146717,11148,8,Furniture,Storage Cabinets,Debit Card,18340
+B-27443,228955,24951,5,Electronics,Laptops,EMI,45791
+B-27444,27754,4645,4,Electronics,Smart Watches,EMI,6939
+B-27445,48726,-2028,2,Furniture,Bookshelves,Debit Card,24363
+B-27445,7461,-140,2,Clothing,Kurtas,Credit Card,3731
+B-27445,85690,3284,4,Electronics,Smart Watches,Credit Card,21423
+B-27446,19242,2370,5,Clothing,Dresses,UPI,3848
+B-27446,5647,1050,6,Clothing,Dresses,Net Banking,941
+B-27446,99728,10664,2,Electronics,Smart Watches,UPI,49864
+B-27447,111782,20124,6,Furniture,Sofas,Debit Card,18630
+B-27447,131980,6552,5,Furniture,Study Tables,UPI,26396
+B-27447,62440,12394,4,Electronics,Smart Watches,Credit Card,15610
+B-27448,54326,-2017,5,Electronics,Headphones,Debit Card,10865
+B-27448,17497,2641,5,Clothing,Jeans,Debit Card,3499
+B-27448,68101,963,6,Electronics,Laptops,Net Banking,11350
+B-27449,15158,1173,1,Furniture,Desk Lamps,Net Banking,15158
+B-27449,41285,-3192,6,Electronics,Cameras,Cash on Delivery,6881
+B-27450,188631,28967,7,Electronics,Headphones,UPI,26947
+B-27450,28264,4636,5,Furniture,Bookshelves,Net Banking,5653
+B-27451,25538,4608,5,Clothing,Dresses,EMI,5108
+B-27451,11317,363,6,Clothing,Kurtas,Cash on Delivery,1886
+B-27451,55816,7197,4,Furniture,Desk Lamps,UPI,13954
+B-27451,200394,-12925,8,Furniture,Sofas,Cash on Delivery,25049
+B-27452,4228,1115,3,Furniture,Bookshelves,Credit Card,1409
+B-27452,56360,13096,1,Electronics,Gaming Consoles,Debit Card,56360
+B-27453,119356,-8869,7,Furniture,Desk Lamps,Debit Card,17051
+B-27454,4088,937,1,Clothing,Jeans,EMI,4088
+B-27454,8271,888,8,Clothing,T-shirts,Cash on Delivery,1034
+B-27454,32949,5452,2,Furniture,Sofas,UPI,16475
+B-27455,12069,519,7,Furniture,Bookshelves,Credit Card,1724
+B-27455,21867,-1737,6,Clothing,Dresses,Credit Card,3645
+B-27455,19637,1956,1,Furniture,Office Chairs,Net Banking,19637
+B-27455,74927,9645,3,Furniture,Storage Cabinets,UPI,24976
+B-27456,133054,10533,2,Electronics,Headphones,Debit Card,66527
+B-27456,57522,-4473,6,Electronics,Headphones,EMI,9587
+B-27456,174870,42961,8,Furniture,Study Tables,Credit Card,21859
+B-27456,13300,3131,4,Clothing,Kurtas,Debit Card,3325
+B-27456,79029,17175,6,Electronics,Laptops,Credit Card,13172
+B-27457,153124,19117,7,Furniture,Bookshelves,EMI,21875
+B-27457,11666,2703,7,Clothing,Jeans,Credit Card,1667
+B-27457,16452,2292,7,Clothing,T-shirts,EMI,2350
+B-27457,21120,4685,5,Clothing,Kurtas,UPI,4224
+B-27458,3173,-145,2,Clothing,Jackets,EMI,1587
+B-27458,6146,-256,4,Clothing,Jackets,Debit Card,1537
+B-27458,5893,-387,3,Furniture,Bookshelves,EMI,1964
+B-27459,18890,1986,5,Clothing,T-shirts,Debit Card,3778
+B-27459,45007,2697,6,Furniture,Bookshelves,Debit Card,7501
+B-27460,178129,-12863,7,Furniture,Bookshelves,EMI,25447
+B-27460,106146,-6327,2,Electronics,Laptops,Net Banking,53073
+B-27460,324118,-24169,5,Electronics,Gaming Consoles,UPI,64824
+B-27460,16261,2824,4,Clothing,Jackets,Credit Card,4065
+B-27461,36286,7746,2,Electronics,Smart Watches,UPI,18143
+B-27461,214643,35360,4,Electronics,Headphones,UPI,53661
+B-27461,49967,11392,1,Electronics,Headphones,Debit Card,49967
+B-27461,95407,1602,4,Electronics,Smartphones,UPI,23852
+B-27462,65503,4752,2,Electronics,Headphones,EMI,32752
+B-27462,9664,1257,2,Clothing,Dresses,UPI,4832
+B-27462,126395,15296,5,Furniture,Desk Lamps,EMI,25279
+B-27463,7580,261,2,Furniture,Bookshelves,Credit Card,3790
+B-27463,30678,7760,7,Clothing,Jackets,UPI,4383
+B-27463,130082,27467,6,Furniture,Sofas,UPI,21680
+B-27464,214457,-12386,7,Electronics,Laptops,Net Banking,30637
+B-27464,92585,16912,8,Furniture,Bookshelves,UPI,11573
+B-27464,30338,2156,5,Furniture,Study Tables,Net Banking,6068
+B-27464,32837,2739,3,Furniture,Desk Lamps,EMI,10946
+B-27465,214204,-8063,4,Electronics,Laptops,Debit Card,53551
+B-27465,76036,17200,3,Furniture,Study Tables,EMI,25345
+B-27465,182908,-11503,8,Furniture,Desk Lamps,Credit Card,22864
+B-27466,76819,5803,5,Furniture,Office Chairs,Debit Card,15364
+B-27466,90853,14601,6,Electronics,Laptops,UPI,15142
+B-27466,33532,-2407,7,Clothing,T-shirts,UPI,4790
+B-27467,38469,-446,7,Furniture,Study Tables,UPI,5496
+B-27467,112846,1176,2,Electronics,Smart Watches,Cash on Delivery,56423
+B-27467,25924,-778,1,Electronics,Cameras,UPI,25924
+B-27468,14739,358,6,Clothing,T-shirts,Net Banking,2457
+B-27468,30325,513,8,Clothing,Jeans,Net Banking,3791
+B-27468,333751,32843,6,Electronics,Gaming Consoles,EMI,55625
+B-27469,29683,7235,4,Furniture,Study Tables,EMI,7421
+B-27470,88410,19860,2,Electronics,Smart Watches,Credit Card,44205
+B-27470,25933,3423,8,Clothing,Footwear,Net Banking,3242
+B-27470,438955,-32112,7,Electronics,Smartphones,Debit Card,62708
+B-27471,133793,-3451,6,Furniture,Sofas,EMI,22299
+B-27471,26514,2705,5,Furniture,Desk Lamps,Cash on Delivery,5303
+B-27471,13253,1980,5,Furniture,Office Chairs,EMI,2651
+B-27471,8662,206,5,Clothing,Jeans,EMI,1732
+B-27472,500282,110905,8,Electronics,Smart Watches,Credit Card,62535
+B-27472,12527,-986,6,Furniture,Sofas,UPI,2088
+B-27473,36823,7057,2,Electronics,Cameras,EMI,18412
+B-27473,415188,104428,8,Electronics,Laptops,UPI,51899
+B-27473,76209,18996,4,Furniture,Sofas,EMI,19052
+B-27473,88169,127,6,Furniture,Desk Lamps,EMI,14695
+B-27474,265668,-10851,5,Electronics,Gaming Consoles,Cash on Delivery,53134
+B-27474,23724,5886,1,Furniture,Storage Cabinets,Cash on Delivery,23724
+B-27475,3867,-141,1,Clothing,Jeans,Net Banking,3867
+B-27475,400179,31915,6,Electronics,Gaming Consoles,EMI,66697
+B-27476,63649,13361,8,Furniture,Bookshelves,Credit Card,7956
+B-27476,17667,-117,2,Furniture,Desk Lamps,EMI,8834
+B-27477,20168,-1172,1,Furniture,Desk Lamps,Net Banking,20168
+B-27477,151757,34094,3,Electronics,Cameras,Net Banking,50586
+B-27478,19071,5086,4,Electronics,Cameras,UPI,4768
+B-27478,13082,640,3,Clothing,Footwear,EMI,4361
+B-27478,36433,5475,1,Electronics,Laptops,EMI,36433
+B-27478,107823,-5689,2,Electronics,Laptops,UPI,53912
+B-27479,6514,193,1,Furniture,Desk Lamps,UPI,6514
+B-27479,24202,1905,5,Clothing,Kurtas,Net Banking,4840
+B-27479,139624,13649,5,Furniture,Study Tables,Net Banking,27925
+B-27480,177062,28617,3,Electronics,Smart Watches,Cash on Delivery,59021
+B-27480,8578,1087,7,Furniture,Office Chairs,EMI,1225
+B-27480,87263,6768,5,Furniture,Desk Lamps,UPI,17453
+B-27480,155298,23536,4,Electronics,Smartphones,Cash on Delivery,38825
+B-27481,3613,423,1,Clothing,Dresses,Net Banking,3613
+B-27481,41432,5621,8,Clothing,T-shirts,Net Banking,5179
+B-27481,50970,-1641,2,Electronics,Cameras,UPI,25485
+B-27482,16813,1465,7,Clothing,Kurtas,Credit Card,2402
+B-27482,184167,49657,8,Electronics,Smart Watches,Credit Card,23021
+B-27482,414832,63111,7,Electronics,Gaming Consoles,Credit Card,59262
+B-27482,132868,34161,5,Electronics,Smartphones,Debit Card,26574
+B-27483,27845,-171,1,Furniture,Sofas,Net Banking,27845
+B-27483,16590,-342,6,Clothing,Jackets,Debit Card,2765
+B-27484,279172,-8107,6,Electronics,Laptops,Debit Card,46529
+B-27485,42779,2371,4,Furniture,Desk Lamps,UPI,10695
+B-27486,54666,7695,8,Furniture,Office Chairs,Cash on Delivery,6833
+B-27486,73686,15773,6,Electronics,Laptops,Credit Card,12281
+B-27486,12282,-112,1,Furniture,Desk Lamps,Net Banking,12282
+B-27487,3099,285,1,Furniture,Sofas,UPI,3099
+B-27487,102704,-6403,8,Furniture,Study Tables,Net Banking,12838
+B-27487,16513,-165,1,Electronics,Laptops,Cash on Delivery,16513
+B-27488,151335,16007,4,Electronics,Smartphones,Cash on Delivery,37834
+B-27488,3457,-37,3,Furniture,Office Chairs,Net Banking,1152
+B-27489,237342,15260,8,Electronics,Laptops,EMI,29668
+B-27490,70600,10108,3,Furniture,Storage Cabinets,Credit Card,23533
+B-27490,72185,16363,5,Electronics,Cameras,Debit Card,14437
+B-27490,188335,24698,8,Furniture,Desk Lamps,Debit Card,23542
+B-27491,179962,44198,8,Furniture,Sofas,UPI,22495
+B-27491,46896,6931,7,Furniture,Desk Lamps,EMI,6699
+B-27492,15792,-988,7,Clothing,Jeans,Net Banking,2256
+B-27492,2173,156,2,Furniture,Office Chairs,EMI,1087
+B-27493,149164,-9602,8,Furniture,Study Tables,Cash on Delivery,18646
+B-27493,410614,22199,6,Electronics,Cameras,Debit Card,68436
+B-27493,19357,4097,8,Furniture,Desk Lamps,EMI,2420
+B-27494,11817,1525,4,Clothing,Kurtas,UPI,2954
+B-27494,64714,488,3,Furniture,Study Tables,Credit Card,21571
+B-27494,7059,1202,3,Clothing,Kurtas,Credit Card,2353
+B-27495,98413,1730,5,Furniture,Bookshelves,UPI,19683
+B-27495,197709,30829,7,Electronics,Smartphones,Cash on Delivery,28244
+B-27496,50531,10651,5,Electronics,Gaming Consoles,Net Banking,10106
+B-27496,64351,9671,4,Furniture,Desk Lamps,Cash on Delivery,16088
+B-27496,14061,3268,3,Clothing,Jackets,Cash on Delivery,4687
+B-27496,261359,12268,7,Electronics,Laptops,Cash on Delivery,37337
+B-27497,125922,11714,2,Electronics,Smartphones,Cash on Delivery,62961
+B-27497,18887,-360,1,Furniture,Bookshelves,UPI,18887
+B-27497,8067,2001,7,Furniture,Storage Cabinets,Net Banking,1152
+B-27497,8109,-388,4,Clothing,T-shirts,Cash on Delivery,2027
+B-27497,100396,24724,2,Electronics,Gaming Consoles,Cash on Delivery,50198
+B-27498,36020,8926,1,Electronics,Headphones,Debit Card,36020
+B-27498,46896,3056,2,Furniture,Bookshelves,Cash on Delivery,23448
+B-27498,4621,723,1,Clothing,Footwear,Debit Card,4621
+B-27499,22982,4939,1,Furniture,Sofas,UPI,22982
+B-27499,107392,1635,5,Electronics,Smart Watches,Cash on Delivery,21478
+B-27499,91183,-3,6,Furniture,Desk Lamps,Net Banking,15197
+B-27500,27279,4078,8,Clothing,Jackets,Credit Card,3410
+B-27500,125982,-3493,8,Furniture,Bookshelves,Credit Card,15748
+B-27500,375014,40259,7,Electronics,Cameras,Debit Card,53573
+B-27500,161914,32701,6,Furniture,Desk Lamps,Cash on Delivery,26986
+B-27501,32975,6075,6,Furniture,Sofas,Debit Card,5496
+B-27501,38456,5388,8,Clothing,Jackets,EMI,4807
+B-27501,6893,823,5,Clothing,Jeans,EMI,1379
+B-27501,58776,5933,3,Furniture,Study Tables,EMI,19592
+B-27501,18205,1186,7,Clothing,Jeans,Net Banking,2601
+B-27502,32322,3858,2,Furniture,Desk Lamps,Debit Card,16161
+B-27503,95350,3115,2,Electronics,Gaming Consoles,UPI,47675
+B-27503,49503,6202,2,Furniture,Desk Lamps,Credit Card,24752
+B-27503,47508,6178,2,Furniture,Bookshelves,Cash on Delivery,23754
+B-27504,78832,2401,7,Furniture,Desk Lamps,Cash on Delivery,11262
+B-27504,107926,-2034,5,Furniture,Study Tables,EMI,21585
+B-27504,9151,1216,2,Clothing,Dresses,Credit Card,4576
+B-27505,96262,22527,6,Furniture,Sofas,Net Banking,16044
+B-27505,84543,-694,4,Furniture,Sofas,Cash on Delivery,21136
+B-27505,14401,37,8,Clothing,Jackets,Net Banking,1800
+B-27505,37713,9155,8,Electronics,Cameras,Credit Card,4714
+B-27506,142145,21792,6,Electronics,Laptops,Debit Card,23691
+B-27506,123284,-1366,8,Furniture,Storage Cabinets,Net Banking,15411
+B-27506,67748,14882,3,Furniture,Sofas,UPI,22583
+B-27506,30541,2769,1,Electronics,Smartphones,Net Banking,30541
+B-27506,12063,2049,2,Furniture,Bookshelves,Credit Card,6032
+B-27507,13374,995,7,Clothing,Jeans,Debit Card,1911
+B-27507,13526,-623,8,Clothing,T-shirts,Cash on Delivery,1691
+B-27507,16869,2434,5,Clothing,Jeans,Net Banking,3374
+B-27507,24900,-1072,5,Furniture,Office Chairs,EMI,4980
+B-27508,47902,8136,6,Furniture,Bookshelves,Net Banking,7984
+B-27508,6001,1012,5,Clothing,Jackets,Credit Card,1200
+B-27508,147436,28150,3,Electronics,Cameras,Net Banking,49145
+B-27509,33475,1427,5,Electronics,Smartphones,Debit Card,6695
+B-27509,45544,12297,2,Furniture,Study Tables,Net Banking,22772
+B-27510,77797,18403,6,Furniture,Desk Lamps,Cash on Delivery,12966
+B-27510,379943,4248,8,Electronics,Smart Watches,Debit Card,47493
+B-27510,3866,680,3,Clothing,Footwear,Credit Card,1289
+B-27510,66399,5172,6,Electronics,Headphones,EMI,11067
+B-27510,17859,492,4,Clothing,Jeans,Net Banking,4465
+B-27511,101982,10560,2,Electronics,Gaming Consoles,Debit Card,50991
+B-27511,167071,1021,3,Electronics,Laptops,Cash on Delivery,55690
+B-27511,56983,9069,3,Electronics,Gaming Consoles,EMI,18994
+B-27512,8068,1902,3,Clothing,Jackets,EMI,2689
+B-27512,59855,6499,7,Furniture,Desk Lamps,Cash on Delivery,8551
+B-27512,36929,2372,8,Clothing,Jackets,Credit Card,4616
+B-27513,4287,494,6,Clothing,Footwear,Cash on Delivery,715
+B-27513,226781,16653,6,Electronics,Smartphones,Debit Card,37797
+B-27513,64150,3584,4,Electronics,Smart Watches,Net Banking,16038
+B-27514,11670,1860,3,Furniture,Sofas,Net Banking,3890
+B-27514,4156,362,2,Clothing,Kurtas,UPI,2078
+B-27515,84049,18999,7,Electronics,Gaming Consoles,Net Banking,12007
+B-27515,1990,-141,1,Clothing,Kurtas,UPI,1990
+B-27515,495718,55624,8,Electronics,Gaming Consoles,UPI,61965
+B-27515,94950,1874,6,Furniture,Desk Lamps,Credit Card,15825
+B-27516,40320,388,4,Furniture,Study Tables,Net Banking,10080
+B-27516,45285,1386,2,Furniture,Storage Cabinets,Cash on Delivery,22643
+B-27516,10389,2706,1,Furniture,Desk Lamps,Cash on Delivery,10389
+B-27516,25016,-829,1,Electronics,Smartphones,Net Banking,25016
+B-27516,23510,2137,5,Furniture,Study Tables,UPI,4702
+B-27517,213331,53857,4,Electronics,Cameras,Net Banking,53333
+B-27517,107487,12415,2,Electronics,Laptops,Debit Card,53744
+B-27517,18714,-1258,7,Furniture,Desk Lamps,Net Banking,2673
+B-27518,104969,26269,2,Electronics,Smartphones,EMI,52485
+B-27518,6086,440,3,Clothing,Jackets,EMI,2029
+B-27519,159100,37045,3,Electronics,Laptops,Net Banking,53033
+B-27519,20808,3972,2,Furniture,Desk Lamps,Debit Card,10404
+B-27520,7511,136,1,Furniture,Desk Lamps,Credit Card,7511
+B-27520,50220,-1169,6,Electronics,Gaming Consoles,Debit Card,8370
+B-27520,159861,19845,3,Electronics,Headphones,Debit Card,53287
