@@ -93,11 +93,11 @@ The repository is organized as follows:
 Background Image/
 │   └── Dark Gradient.png
 │
-├── Datasets/
+Datasets/
 │   ├── Details.csv
 │   └── Orders.csv
 │
-├── Screenshots/
+Screenshots/
 │   ├── screenshot1.PNG
 │   ├── screenshot2.PNG
 │   ├── screenshot3.PNG
