@@ -112,6 +112,40 @@ Background Image/
 └── README.md
 ```
 
+## Dashboard Preview
+
+The following screenshots demonstrate the dashboard under different filter selections.
+
+![Overall Dashboard](Screenshots/screenshot1.PNG)
+
+### 2. State-Level Analysis
+
+![Punjab State Analysis](Screenshots/screenshot7.PNG)
+
+![Maharashtra State Analysis](Screenshots/screenshot8.PNG)
+
+### 3. Quarterly Analysis
+
+**Quarter 1**
+
+![Quarter 1 Dashboard](Screenshots/screenshot2.PNG)
+
+**Quarter 2**
+
+![Quarter 2 Dashboard](Screenshots/screenshot3.PNG)
+
+**Quarter 3**
+
+![Quarter 3 Dashboard](Screenshots/screenshot4.PNG)
+
+**Quarter 4**
+
+![Quarter 4 Dashboard](Screenshots/screenshot5.PNG)
+
+### 4. State Filter
+
+![State Filter Selection](Screenshots/screenshot6.PNG)
+
 ## Learning Outcomes
 
 Through this project, I gained practical experience in:
