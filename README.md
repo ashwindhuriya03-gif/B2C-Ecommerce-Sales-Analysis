@@ -116,7 +116,7 @@ Background Image/
 
 The following screenshots demonstrate the dashboard under different filter selections.
 
-### Overall Dashboard
+### 1. Overall Dashboard
 
 ![Overall Dashboard](Screenshots/screenshot1.PNG)
 
