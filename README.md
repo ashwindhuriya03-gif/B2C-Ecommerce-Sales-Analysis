@@ -116,6 +116,8 @@ Background Image/
 
 The following screenshots demonstrate the dashboard under different filter selections.
 
+### Overall Dashboard
+
 ![Overall Dashboard](Screenshots/screenshot1.PNG)
 
 ### 2. State-Level Analysis
