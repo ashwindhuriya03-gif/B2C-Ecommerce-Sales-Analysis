@@ -1,4 +1,4 @@
-# B2C Ecommerce Sales Dashboard
+# B2C Ecommerce Sales Analysis Dashboard
 
 ## Project Overview
 
